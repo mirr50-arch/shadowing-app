@@ -562,7 +562,8 @@ async function listen(s, my){
   const ok = await poll(my, () => {
     const t = P.time();
     /* 이동 직후에는 예전 위치가 잠깐 나오므로, 구간에 들어온 뒤부터 종료를 잰다 */
-    if (!armed && t >= s.start - PAD - .7 && t < s.end) armed = true;
+    /* 휴대폰은 이동(seek) 뒤에도 잠깐 예전 위치(문장 끝)를 알려 준다. 문장 앞부분에 들어와야만 재기 시작한다 */
+    if (!armed && t >= s.start - PAD - .7 && t < s.start + Math.max(.3, Math.min(1.5, (s.end - s.start) / 2))) armed = true;
     still = t === last && !paused ? still + 1 : 0; last = t;
     if (still === 200) note('영상이 재생되지 않고 있습니다. 영상 화면의 재생 버튼을 한 번 눌러 주세요.', true);
     if (V.kind === 'file' && lv.ended) return true;
