@@ -1,0 +1,4822 @@
+[
+{
+"start": 0.0,
+"end": 1.4,
+"en": "Be more out of my league."
+},
+{
+"start": 1.4,
+"end": 2.64,
+"en": "Ross, back me up here."
+},
+{
+"start": 2.64,
+"end": 4.8,
+"en": "He can never get a woman like that in a million years."
+},
+{
+"start": 4.8,
+"end": 5.72,
+"en": "Thank you, buddy."
+},
+{
+"start": 7.08,
+"end": 11.68,
+"en": "Oh, oh, but you know you always see these really beautiful women with these really nothing guys."
+},
+{
+"start": 11.68,
+"end": 13.2,
+"en": "You could be one of those guys."
+},
+{
+"start": 14.72,
+"end": 15.56,
+"en": "He could do that."
+},
+{
+"start": 15.56,
+"end": 16.36,
+"en": "Absolutely."
+},
+{
+"start": 16.36,
+"end": 17.56,
+"en": "Yeah, absolutely."
+},
+{
+"start": 17.76,
+"end": 20.52,
+"en": "Oh god, I can't believe I'm even considering this."
+},
+{
+"start": 20.68,
+"end": 22.16,
+"en": "I'm very, very aware of my tongue."
+},
+{
+"start": 22.16,
+"end": 23.44,
+"en": "Come on, come on."
+},
+{
+"start": 23.56,
+"end": 24.56,
+"en": "Here it goes."
+},
+{
+"start": 30.0,
+"end": 31.48,
+"en": "Yes?"
+},
+{
+"start": 31.48,
+"end": 32.56,
+"en": "Hi."
+},
+{
+"start": 32.56,
+"end": 37.2,
+"en": "Um Okay, next word would be uh Chandler."
+},
+{
+"start": 38.12,
+"end": 44.44,
+"en": "Chandler is my name and uh Hi."
+},
+{
+"start": 44.44,
+"end": 46.08,
+"en": "Yes, you said that."
+},
+{
+"start": 46.08,
+"end": 46.72,
+"en": "Yes."
+},
+{
+"start": 46.72,
+"end": 52.8,
+"en": "Yes, I did, but what I didn't say was what I was about to say, what I wanted to say was uh Would you like to go out with me sometime?"
+},
+{
+"start": 52.8,
+"end": 53.12,
+"en": "Thank you."
+},
+{
+"start": 53.12,
+"end": 55.8,
+"en": "Good night."
+},
+{
+"start": 58.96,
+"end": 61.04,
+"en": "Hey, who's this little naked guy?"
+},
+{
+"start": 61.24,
+"end": 63.8,
+"en": "Uh that little naked guy would be me."
+},
+{
+"start": 65.0,
+"end": 66.56,
+"en": "Look at the little thing."
+},
+{
+"start": 66.8,
+"end": 69.32,
+"en": "Yes."
+},
+{
+"start": 69.48,
+"end": 70.4,
+"en": "Yes, fine."
+},
+{
+"start": 70.4,
+"end": 71.68,
+"en": "That is my penis."
+},
+{
+"start": 72.88,
+"end": 74.52,
+"en": "Can we be grown-ups now?"
+},
+{
+"start": 75.52,
+"end": 76.64,
+"en": "Who are those people?"
+},
+{
+"start": 77.32,
+"end": 78.32,
+"en": "Not me."
+},
+{
+"start": 78.32,
+"end": 80.6,
+"en": "Oh, that's Nana right there in the middle."
+},
+{
+"start": 80.6,
+"end": 81.84,
+"en": "Wow."
+},
+{
+"start": 81.84,
+"end": 83.0,
+"en": "Yeah, let's see."
+},
+{
+"start": 83.32,
+"end": 85.48,
+"en": "Me and the gang at Java Joe's."
+},
+{
+"start": 86.16,
+"end": 88.72,
+"en": "Wow, Monica, you look just like your grandmother."
+},
+{
+"start": 88.72,
+"end": 90.12,
+"en": "How old was she there?"
+},
+{
+"start": 90.52,
+"end": 92.04,
+"en": "1939."
+},
+{
+"start": 92.04,
+"end": 94.16,
+"en": "Yeah, uh 24, 25."
+},
+{
+"start": 94.36,
+"end": 95.56,
+"en": "Huh."
+},
+{
+"start": 95.56,
+"end": 96.96,
+"en": "Looks like a fun gang."
+},
+{
+"start": 103.16,
+"end": 104.68,
+"en": "Ooh, look, look, look, look, look."
+},
+{
+"start": 104.68,
+"end": 106.56,
+"en": "I got Monica naked."
+},
+{
+"start": 110.2,
+"end": 111.88,
+"en": "No, no, that would be me again."
+},
+{
+"start": 117.36,
+"end": 119.4,
+"en": "I'm uh just trying something."
+},
+{
+"start": 119.96,
+"end": 121.84,
+"en": "Oh, hey, don't do that."
+},
+{
+"start": 122.76,
+"end": 124.28,
+"en": "It's worse than the thumb."
+},
+{
+"start": 125.96,
+"end": 127.72,
+"en": "Hey, this is so unfair."
+},
+{
+"start": 127.72,
+"end": 129.24,
+"en": "Oh, why is it unfair?"
+},
+{
+"start": 129.36,
+"end": 131.12,
+"en": "So, I have a flaw."
+},
+{
+"start": 131.12,
+"end": 132.2,
+"en": "Big deal."
+},
+{
+"start": 132.52,
+"end": 135.24,
+"en": "Like Joey's constant knuckle cracking isn't annoying?"
+},
+{
+"start": 135.24,
+"end": 137.6,
+"en": "And Ross with his over pronouncing every single word?"
+},
+{
+"start": 137.6,
+"end": 140.12,
+"en": "And Monica with that snort when she laughs?"
+},
+{
+"start": 140.12,
+"end": 142.0,
+"en": "I mean, what the hell IS THAT THING?"
+},
+{
+"start": 144.28,
+"end": 145.64,
+"en": "I ACCEPT ALL OF THOSE FLAWS."
+},
+{
+"start": 145.64,
+"end": 147.64,
+"en": "Why can't you accept me for this?"
+},
+{
+"start": 154.8,
+"end": 159.22,
+"en": "Does the knuckle cracking bother everybody?"
+},
+{
+"start": 160.28,
+"end": 163.84,
+"en": "Well, I I could live without it."
+},
+{
+"start": 166.52,
+"end": 170.76,
+"en": "Was it like a little annoying or is it like when Phoebe chews her hair?"
+},
+{
+"start": 174.04,
+"end": 176.08,
+"en": "Oh, no, don't listen to him, Pheebs, all right?"
+},
+{
+"start": 176.08,
+"end": 177.28,
+"en": "I think it's endearing."
+},
+{
+"start": 177.32,
+"end": 179.96,
+"en": "Oh, you do, DO YOU?"
+},
+{
+"start": 185.84,
+"end": 189.16,
+"en": "YOU KNOW, THERE'S NOTHING WRONG WITH speaking correctly."
+},
+{
+"start": 189.44,
+"end": 191.48,
+"en": "Indeed, there isn't."
+},
+{
+"start": 194.12,
+"end": 195.76,
+"en": "I should really get back to work."
+},
+{
+"start": 196.08,
+"end": 198.68,
+"en": "Yeah, otherwise someone might get what they actually ordered."
+},
+{
+"start": 198.68,
+"end": 200.64,
+"en": "Well."
+},
+{
+"start": 200.64,
+"end": 201.96,
+"en": "Uh-huh."
+},
+{
+"start": 201.96,
+"end": 204.88,
+"en": "The hair comes out and the gloves come off."
+},
+{
+"start": 212.84,
+"end": 215.68,
+"en": "Looks like she didn't leave in such a hurry after all."
+},
+{
+"start": 215.68,
+"end": 219.2,
+"en": "Oh, I think this is the episode of Three's Company where there's some kind of misunderstanding."
+},
+{
+"start": 223.24,
+"end": 225.08,
+"en": "Then I've already seen this one."
+},
+{
+"start": 227.2,
+"end": 228.44,
+"en": "Are you through with that?"
+},
+{
+"start": 229.16,
+"end": 229.8,
+"en": "Yeah, sorry."
+},
+{
+"start": 229.8,
+"end": 233.2,
+"en": "The swallowing slowed me down."
+},
+{
+"start": 233.2,
+"end": 235.12,
+"en": "Whose little ball of paper is this?"
+},
+{
+"start": 235.28,
+"end": 236.04,
+"en": "Oh, that would be mine."
+},
+{
+"start": 236.04,
+"end": 242.0,
+"en": "See, uh I wrote a note to myself and then I realized I didn't need the note, so I balled it up and now I wish I was dead."
+},
+{
+"start": 243.96,
+"end": 245.48,
+"en": "She already fluffed that pillow."
+},
+{
+"start": 245.48,
+"end": 249.44,
+"en": "Monica, you know you already fluffed, but it's fine."
+},
+{
+"start": 249.44,
+"end": 250.4,
+"en": "Look, I'm sorry guys."
+},
+{
+"start": 250.4,
+"end": 253.08,
+"en": "I just don't want to give them any more ammunition than they already have."
+},
+{
+"start": 253.08,
+"end": 258.84,
+"en": "Yes, and we all know how cruel a parent can be about the flatness of a child's pillow."
+},
+{
+"start": 258.84,
+"end": 260.04,
+"en": "Monica, hi."
+},
+{
+"start": 260.04,
+"end": 260.84,
+"en": "Um"
+},
+{
+"start": 261.88,
+"end": 264.48,
+"en": "Monica, um you're scaring me."
+},
+{
+"start": 265.72,
+"end": 268.8,
+"en": "I mean you're like you're like all chaotic and twirly, you know?"
+},
+{
+"start": 268.8,
+"end": 271.12,
+"en": "And not not in a good way."
+},
+{
+"start": 272.64,
+"end": 273.92,
+"en": "Hey, calm down."
+},
+{
+"start": 273.92,
+"end": 278.64,
+"en": "You don't see Ross getting all chaotic and twirly every time they come."
+},
+{
+"start": 278.68,
+"end": 282.4,
+"en": "That's because as far as my parents are concerned, Ross can do no wrong."
+},
+{
+"start": 282.68,
+"end": 284.84,
+"en": "You see, he's the prince."
+},
+{
+"start": 284.84,
+"end": 289.36,
+"en": "Apparently, they had some big ceremony before I WAS BORN."
+},
+{
+"start": 300.6,
+"end": 303.0,
+"en": "OH, RACH, WE'RE RUNNING LOW ON RESUMES OVER HERE."
+},
+{
+"start": 303.12,
+"end": 305.76,
+"en": "Do you really want a job with Popular Mechanics?"
+},
+{
+"start": 305.76,
+"end": 310.04,
+"en": "Well, if you're going to work for mechanics, those are the ones to work for."
+},
+{
+"start": 310.24,
+"end": 312.8,
+"en": "Hey, look you guys, I'm going for anything here, okay?"
+},
+{
+"start": 312.8,
+"end": 314.4,
+"en": "I cannot be a waitress anymore."
+},
+{
+"start": 314.4,
+"end": 315.16,
+"en": "I mean it."
+},
+{
+"start": 315.16,
+"end": 318.92,
+"en": "I'm sick of the lousy tips, sick of being called excuse me."
+},
+{
+"start": 320.4,
+"end": 322.24,
+"en": "Rach, did you proofread these?"
+},
+{
+"start": 322.88,
+"end": 324.64,
+"en": "Uh yeah, why?"
+},
+{
+"start": 324.92,
+"end": 326.16,
+"en": "Uh nothing."
+},
+{
+"start": 326.16,
+"end": 330.68,
+"en": "I'm sure they'll be impressed with your excellent computer skills."
+},
+{
+"start": 330.68,
+"end": 332.28,
+"en": "Oh my god!"
+},
+{
+"start": 333.64,
+"end": 335.64,
+"en": "Oh, do you think it's on all of them?"
+},
+{
+"start": 339.12,
+"end": 339.56,
+"en": "Oh, no."
+},
+{
+"start": 339.56,
+"end": 341.88,
+"en": "I'm sure the Xerox machine caught a few."
+},
+{
+"start": 342.28,
+"end": 343.36,
+"en": "So, what do you think?"
+},
+{
+"start": 344.04,
+"end": 346.52,
+"en": "I think it's the most beautiful table I've ever seen."
+},
+{
+"start": 346.6,
+"end": 347.56,
+"en": "I know."
+},
+{
+"start": 347.88,
+"end": 348.8,
+"en": "So, how does this work?"
+},
+{
+"start": 348.8,
+"end": 351.44,
+"en": "Going to balance the plates on these little guys' heads?"
+},
+{
+"start": 351.52,
+"end": 351.92,
+"en": "Who cares?"
+},
+{
+"start": 351.92,
+"end": 353.0,
+"en": "We'll eat at the sink."
+},
+{
+"start": 353.0,
+"end": 354.2,
+"en": "Come on, let's go."
+},
+{
+"start": 356.24,
+"end": 357.32,
+"en": "HEADS-UP, ROSS."
+},
+{
+"start": 357.92,
+"end": 359.0,
+"en": "SCORE!"
+},
+{
+"start": 359.0,
+"end": 360.04,
+"en": "YOU SUCK."
+},
+{
+"start": 362.08,
+"end": 362.84,
+"en": "HEY, HEY."
+},
+{
+"start": 362.84,
+"end": 365.44,
+"en": "HEY."
+},
+{
+"start": 366.0,
+"end": 368.64,
+"en": "And this from the cry for help department."
+},
+{
+"start": 368.64,
+"end": 369.96,
+"en": "Are you wearing makeup?"
+},
+{
+"start": 372.28,
+"end": 373.2,
+"en": "Yes, I am."
+},
+{
+"start": 373.2,
+"end": 376.52,
+"en": "As of today, I am officially Joey Tribbiani, actor/model."
+},
+{
+"start": 377.4,
+"end": 378.36,
+"en": "Thank you."
+},
+{
+"start": 378.6,
+"end": 384.68,
+"en": "That's so funny cuz I was thinking you look more like Joey Tribbiani, man/woman."
+},
+{
+"start": 385.44,
+"end": 386.72,
+"en": "What are you modeling for?"
+},
+{
+"start": 386.72,
+"end": 389.2,
+"en": "Well, you know those posters for the city free clinic?"
+},
+{
+"start": 389.2,
+"end": 389.64,
+"en": "Oh, wow."
+},
+{
+"start": 389.64,
+"end": 392.0,
+"en": "So, you're going to be one of those healthy, healthy, healthy guys?"
+},
+{
+"start": 392.0,
+"end": 392.44,
+"en": "Huh?"
+},
+{
+"start": 392.44,
+"end": 394.44,
+"en": "Oh, you know, the asthma guy's really cute."
+},
+{
+"start": 394.44,
+"end": 395.4,
+"en": "Oh, yeah."
+},
+{
+"start": 396.04,
+"end": 397.04,
+"en": "You know which one you're going to be?"
+},
+{
+"start": 397.04,
+"end": 398.16,
+"en": "No."
+},
+{
+"start": 398.16,
+"end": 401.52,
+"en": "But here, Lyme disease is open, so, you know."
+},
+{
+"start": 401.52,
+"end": 402.12,
+"en": "Good luck, man."
+},
+{
+"start": 402.12,
+"end": 403.48,
+"en": "I hope you get it."
+},
+{
+"start": 403.96,
+"end": 404.14,
+"en": "Thanks."
+},
+{
+"start": 408.72,
+"end": 409.88,
+"en": "Well, you were right."
+},
+{
+"start": 409.88,
+"end": 411.28,
+"en": "How can they do this to us?"
+},
+{
+"start": 411.28,
+"end": 412.32,
+"en": "Oh, it's Thanksgiving."
+},
+{
+"start": 412.88,
+"end": 413.36,
+"en": "Oh, okay."
+},
+{
+"start": 413.36,
+"end": 414.0,
+"en": "I'll tell you what."
+},
+{
+"start": 414.0,
+"end": 415.52,
+"en": "How about if I cook dinner at my place?"
+},
+{
+"start": 415.52,
+"end": 417.04,
+"en": "I'll make it just like Mom's."
+},
+{
+"start": 417.6,
+"end": 420.08,
+"en": "Will you make the mashed potatoes with the lumps?"
+},
+{
+"start": 421.56,
+"end": 425.32,
+"en": "You know, they're not actually supposed to I'll work on the lumps."
+},
+{
+"start": 426.96,
+"end": 428.16,
+"en": "Joey, you're going home, right?"
+},
+{
+"start": 428.16,
+"end": 429.12,
+"en": "Yeah."
+},
+{
+"start": 429.12,
+"end": 432.52,
+"en": "And I assume Chandler, you're still boycotting all the Pilgrim holidays."
+},
+{
+"start": 434.32,
+"end": 436.28,
+"en": "Yes, every can go one of"
+},
+{
+"start": 437.16,
+"end": 438.88,
+"en": "And Phoebe, you're going to be with your grandma?"
+},
+{
+"start": 438.88,
+"end": 440.36,
+"en": "Yeah, and and her boyfriend."
+},
+{
+"start": 440.36,
+"end": 443.44,
+"en": "But we're celebrating Thanksgiving in December CUZ HE'S LUNAR."
+},
+{
+"start": 444.0,
+"end": 445.52,
+"en": "PAYCHECK!"
+},
+{
+"start": 445.52,
+"end": 449.12,
+"en": "LOOK AT THE WINDOW, THERE'S my name behind me!"
+},
+{
+"start": 451.4,
+"end": 453.72,
+"en": "I remember the day I got my first paycheck."
+},
+{
+"start": 453.72,
+"end": 456.8,
+"en": "There was a cave-in in one of the mines, and eight people were killed."
+},
+{
+"start": 459.08,
+"end": 460.64,
+"en": "Wow, you worked in a mine?"
+},
+{
+"start": 460.92,
+"end": 462.36,
+"en": "I worked in a Dairy Queen."
+},
+{
+"start": 462.36,
+"end": 463.16,
+"en": "Why?"
+},
+{
+"start": 466.56,
+"end": 468.4,
+"en": "God, isn't this exciting?"
+},
+{
+"start": 468.4,
+"end": 469.76,
+"en": "I earned this."
+},
+{
+"start": 469.76,
+"end": 473.44,
+"en": "I wiped tables for it, I steamed milk for it, and it was totally"
+},
+{
+"start": 474.8,
+"end": 476.24,
+"en": "not worth it."
+},
+{
+"start": 477.28,
+"end": 478.4,
+"en": "Who's FICA?"
+},
+{
+"start": 478.4,
+"end": 482.04,
+"en": "Why's he getting all my money?"
+},
+{
+"start": 482.04,
+"end": 483.32,
+"en": "I mean, what's a chiller?"
+},
+{
+"start": 483.32,
+"end": 484.48,
+"en": "Look at that."
+},
+{
+"start": 485.76,
+"end": 487.56,
+"en": "Oh, this is not that bad."
+},
+{
+"start": 488.12,
+"end": 489.2,
+"en": "Oh, you're fine."
+},
+{
+"start": 489.2,
+"end": 494.08,
+"en": "Yeah, for a first job you can totally totally live on this."
+},
+{
+"start": 494.08,
+"end": 495.36,
+"en": "Oh, yeah."
+},
+{
+"start": 495.36,
+"end": 496.16,
+"en": "Yeah."
+},
+{
+"start": 496.92,
+"end": 499.2,
+"en": "Hey, by the way, great service today."
+},
+{
+"start": 504.44,
+"end": 505.12,
+"en": "What?"
+},
+{
+"start": 505.12,
+"end": 505.64,
+"en": "Nothing."
+},
+{
+"start": 505.64,
+"end": 506.0,
+"en": "Nothing."
+},
+{
+"start": 506.0,
+"end": 509.08,
+"en": "Just your overcoat sounds remarkably like Brent Musburger."
+},
+{
+"start": 510.16,
+"end": 511.24,
+"en": "Check it out."
+},
+{
+"start": 511.48,
+"end": 512.64,
+"en": "Giants Cowboys."
+},
+{
+"start": 513.64,
+"end": 515.92,
+"en": "You're watching a football game at a funeral?"
+},
+{
+"start": 515.92,
+"end": 517.6,
+"en": "No, it's the pre-game."
+},
+{
+"start": 517.6,
+"end": 519.04,
+"en": "I'm going to watch it at the reception."
+},
+{
+"start": 520.64,
+"end": 522.56,
+"en": "You are a frightening frightening man."
+},
+{
+"start": 524.12,
+"end": 525.28,
+"en": "Oh, no."
+},
+{
+"start": 525.28,
+"end": 526.92,
+"en": "My new Paolo shoes."
+},
+{
+"start": 527.0,
+"end": 528.96,
+"en": "Oh, I hope they're not ruined."
+},
+{
+"start": 533.16,
+"end": 535.16,
+"en": "God, what a great day."
+},
+{
+"start": 536.48,
+"end": 537.04,
+"en": "What?"
+},
+{
+"start": 537.04,
+"end": 537.84,
+"en": "Weather-wise."
+},
+{
+"start": 539.96,
+"end": 541.16,
+"en": "I know, yeah."
+},
+{
+"start": 542.04,
+"end": 544.04,
+"en": "The air, the the trees."
+},
+{
+"start": 545.0,
+"end": 549.64,
+"en": "Even though Nana's gone, there's there's something almost uh I don't know, ALMOST LIFE UH"
+},
+{
+"start": 551.4,
+"end": 552.0,
+"en": "OH, MY GOD."
+},
+{
+"start": 552.0,
+"end": 554.0,
+"en": "OH, I'M FINE."
+},
+{
+"start": 554.0,
+"end": 554.88,
+"en": "NO, I'M FINE."
+},
+{
+"start": 554.88,
+"end": 555.92,
+"en": "OH."
+},
+{
+"start": 555.92,
+"end": 560.68,
+"en": "Just just having my worst fear realized, but Don't tell me."
+},
+{
+"start": 560.68,
+"end": 561.8,
+"en": "Don't tell me."
+},
+{
+"start": 563.2,
+"end": 565.4,
+"en": "Decaf cappuccino for Joey."
+},
+{
+"start": 568.04,
+"end": 569.12,
+"en": "Coffee black."
+},
+{
+"start": 570.88,
+"end": 574.24,
+"en": "Latte."
+},
+{
+"start": 574.24,
+"end": 575.68,
+"en": "And a nice tea."
+},
+{
+"start": 576.12,
+"end": 577.72,
+"en": "I'm getting pretty good at this."
+},
+{
+"start": 579.36,
+"end": 580.6,
+"en": "GOOD FOR ME."
+},
+{
+"start": 585.76,
+"end": 587.92,
+"en": "I GOT TO TELL YOU, I LOVE YOUR MOM'S BOOKS."
+},
+{
+"start": 587.92,
+"end": 588.76,
+"en": "I love her books."
+},
+{
+"start": 588.76,
+"end": 590.64,
+"en": "I cannot get on a plane without one."
+},
+{
+"start": 590.64,
+"end": 592.04,
+"en": "I mean, this is so cool."
+},
+{
+"start": 592.04,
+"end": 596.84,
+"en": "you wouldn't think it's cool if you're 11 years old and all your friends are passing around page 79 of Mistress"
+},
+{
+"start": 598.64,
+"end": 600.16,
+"en": "Hey, hey, HEY, SHE'S ON."
+},
+{
+"start": 602.24,
+"end": 604.16,
+"en": "AH, NOT A BEAN."
+},
+{
+"start": 606.92,
+"end": 609.96,
+"en": "NOW, NOW, WHAT IS THIS ABOUT you you being arrested in London?"
+},
+{
+"start": 609.96,
+"end": 611.0,
+"en": "What is that all about?"
+},
+{
+"start": 611.0,
+"end": 612.36,
+"en": "Your mom was arrested?"
+},
+{
+"start": 612.88,
+"end": 614.52,
+"en": "Busy beaming with pride."
+},
+{
+"start": 615.64,
+"end": 625.56,
+"en": "This is kind of embarrassing, but occasionally after I've been intimate with a man, Now, why would you say that's embarrassing?"
+},
+{
+"start": 625.56,
+"end": 628.88,
+"en": "I just get this craving for Kung Pao chicken."
+},
+{
+"start": 628.88,
+"end": 630.44,
+"en": "THAT'S TOO MUCH INFORMATION."
+},
+{
+"start": 635.16,
+"end": 637.0,
+"en": "ALL RIGHT, SO NOW YOU'RE DOING THIS WHOLE book tour thing."
+},
+{
+"start": 637.0,
+"end": 638.04,
+"en": "How's that going?"
+},
+{
+"start": 638.04,
+"end": 638.96,
+"en": "Oh, fine."
+},
+{
+"start": 638.96,
+"end": 644.48,
+"en": "I'm leaving for New York tomorrow, which I hate, but I get to see my son, who I love."
+},
+{
+"start": 646.4,
+"end": 647.8,
+"en": "And this is the way that I find out."
+},
+{
+"start": 647.8,
+"end": 649.28,
+"en": "Most moms use the phone."
+},
+{
+"start": 650.36,
+"end": 652.08,
+"en": "You know, I don't take this wrong."
+},
+{
+"start": 652.08,
+"end": 654.72,
+"en": "I I just don't see you as a mom, somehow."
+},
+{
+"start": 654.72,
+"end": 656.12,
+"en": "I don't mean that I don't mean that bad."
+},
+{
+"start": 656.12,
+"end": 658.8,
+"en": "Oh, no, I am a fabulous mom."
+},
+{
+"start": 659.08,
+"end": 660.76,
+"en": "I got my son his first condoms."
+},
+{
+"start": 667.08,
+"end": 668.84,
+"en": "And then he burst into flames."
+},
+{
+"start": 668.84,
+"end": 669.92,
+"en": "I just realized?"
+},
+{
+"start": 670.92,
+"end": 674.0,
+"en": "Joker is poker with a J."
+},
+{
+"start": 676.44,
+"end": 679.32,
+"en": "Coincidence?"
+},
+{
+"start": 679.32,
+"end": 684.54,
+"en": "Hey, that's that's Joe incidents WITH A C."
+},
+{
+"start": 685.28,
+"end": 686.12,
+"en": "BEN, YOU READY?"
+},
+{
+"start": 686.12,
+"end": 686.44,
+"en": "YEAH."
+},
+{
+"start": 686.44,
+"end": 687.48,
+"en": "ALL RIGHT, GIVE ME YOUR FOOT."
+},
+{
+"start": 687.48,
+"end": 687.96,
+"en": "OKAY."
+},
+{
+"start": 687.96,
+"end": 689.44,
+"en": "OKAY, on three, Ben."
+},
+{
+"start": 689.44,
+"end": 691.72,
+"en": "One, two, three."
+},
+{
+"start": 692.8,
+"end": 693.48,
+"en": "Come on, man."
+},
+{
+"start": 693.48,
+"end": 694.04,
+"en": "Okay."
+},
+{
+"start": 694.04,
+"end": 694.76,
+"en": "That's it, Ben."
+},
+{
+"start": 694.76,
+"end": 695.08,
+"en": "Okay."
+},
+{
+"start": 695.08,
+"end": 696.52,
+"en": "Okay."
+},
+{
+"start": 696.52,
+"end": 697.92,
+"en": "Uh what do you see?"
+},
+{
+"start": 698.68,
+"end": 701.92,
+"en": "Well, Susan, I see what appears to be a dark vent."
+},
+{
+"start": 702.64,
+"end": 704.12,
+"en": "Wait."
+},
+{
+"start": 704.12,
+"end": 706.8,
+"en": "Yes, it is in fact a dark vent."
+},
+{
+"start": 710.6,
+"end": 711.8,
+"en": "Phoebe, it's open."
+},
+{
+"start": 711.8,
+"end": 712.8,
+"en": "IT'S OPEN."
+},
+{
+"start": 715.84,
+"end": 716.88,
+"en": "WAIT."
+},
+{
+"start": 716.88,
+"end": 718.4,
+"en": "YOU FORGOT YOUR LEGS."
+},
+{
+"start": 724.6,
+"end": 725.92,
+"en": "WHERE HAVE YOU BEEN?"
+},
+{
+"start": 727.12,
+"end": 728.4,
+"en": "LONG STORY, HONEY."
+},
+{
+"start": 728.4,
+"end": 730.12,
+"en": "ALL RIGHT, CAROL, I NEED YOU TO keep pushing."
+},
+{
+"start": 730.12,
+"end": 732.76,
+"en": "I need it I I need Excuse me, can I have this?"
+},
+{
+"start": 734.8,
+"end": 735.32,
+"en": "All right."
+},
+{
+"start": 735.32,
+"end": 735.8,
+"en": "All right."
+},
+{
+"start": 735.8,
+"end": 737.52,
+"en": "There's a few too many people in this room."
+},
+{
+"start": 737.52,
+"end": 739.16,
+"en": "There's about to be one more."
+},
+{
+"start": 739.16,
+"end": 744.12,
+"en": "So, anybody who's not an ex-husband or a lesbian life partner, out you go."
+},
+{
+"start": 745.56,
+"end": 746.16,
+"en": "Say bye-bye."
+},
+{
+"start": 746.16,
+"end": 746.96,
+"en": "Good luck, YOU GUYS."
+},
+{
+"start": 746.96,
+"end": 747.88,
+"en": "GOOD LUCK."
+},
+{
+"start": 748.04,
+"end": 751.08,
+"en": "LET ME ASK YOU, do you have to be Carol's lesbian life partner?"
+},
+{
+"start": 752.92,
+"end": 758.04,
+"en": "We're in a virtual snowstorm of confetti here in Times Square."
+},
+{
+"start": 758.2,
+"end": 760.32,
+"en": "It gets bigger and better every year."
+},
+{
+"start": 760.32,
+"end": 761.44,
+"en": "Here we go, kids."
+},
+{
+"start": 762.48,
+"end": 764.96,
+"en": "And then the peacock bit me."
+},
+{
+"start": 766.0,
+"end": 767.44,
+"en": "Please kiss me at midnight."
+},
+{
+"start": 773.0,
+"end": 774.12,
+"en": "You seen Sandy?"
+},
+{
+"start": 774.12,
+"end": 774.76,
+"en": "Ooh."
+},
+{
+"start": 774.76,
+"end": 781.16,
+"en": "Uh I don't know how to tell you this, but uh she's in Monica's bedroom getting it on with Max, that scientist geek."
+},
+{
+"start": 781.16,
+"end": 781.44,
+"en": "Cool."
+},
+{
+"start": 781.44,
+"end": 781.8,
+"en": "Look at that."
+},
+{
+"start": 781.8,
+"end": 783.28,
+"en": "I didn't know how to tell you."
+},
+{
+"start": 784.72,
+"end": 787.08,
+"en": "Everybody, the ball is dropping."
+},
+{
+"start": 787.2,
+"end": 789.28,
+"en": "What?"
+},
+{
+"start": 789.28,
+"end": 791.32,
+"en": "The ball is dropping."
+},
+{
+"start": 793.88,
+"end": 799.16,
+"en": "In 20 seconds, it'll be midnight, and the moment of joy is upon us."
+},
+{
+"start": 799.92,
+"end": 802.44,
+"en": "Looks like that nose date pack thing worked out."
+},
+{
+"start": 802.96,
+"end": 804.48,
+"en": "Everybody looks so happy."
+},
+{
+"start": 804.48,
+"end": 805.64,
+"en": "I hate that."
+},
+{
+"start": 805.84,
+"end": 807.4,
+"en": "Not everybody's happy."
+},
+{
+"start": 807.6,
+"end": 808.52,
+"en": "Hey Bobby."
+},
+{
+"start": 816.2,
+"end": 818.44,
+"en": "You know, I started to throw this out here."
+},
+{
+"start": 818.44,
+"end": 823.44,
+"en": "I'm no math whiz, but I do believe there are three girls and three guys right here."
+},
+{
+"start": 825.84,
+"end": 829.08,
+"en": "Oh, I don't feel like kissing anyone tonight."
+},
+{
+"start": 829.08,
+"end": 830.92,
+"en": "I can't kiss anyone."
+},
+{
+"start": 831.28,
+"end": 832.68,
+"en": "So, I'm kissing everyone?"
+},
+{
+"start": 833.4,
+"end": 834.16,
+"en": "No, no, no."
+},
+{
+"start": 834.16,
+"end": 835.12,
+"en": "You can't kiss Ross."
+},
+{
+"start": 835.12,
+"end": 835.84,
+"en": "That's your brother."
+},
+{
+"start": 835.84,
+"end": 836.04,
+"en": "Oh, yeah."
+},
+{
+"start": 836.04,
+"end": 836.96,
+"en": "That's right."
+},
+{
+"start": 837.28,
+"end": 837.64,
+"en": "Perfect."
+},
+{
+"start": 837.64,
+"end": 839.68,
+"en": "So, now everybody's going to kiss but me."
+},
+{
+"start": 839.68,
+"end": 841.16,
+"en": "All right, somebody kiss me."
+},
+{
+"start": 841.16,
+"end": 842.88,
+"en": "SOMEBODY KISS ME TILL MIDNIGHT."
+},
+{
+"start": 842.88,
+"end": 844.36,
+"en": "SOMEBODY KISS SOMEBODY KISS ME."
+},
+{
+"start": 844.36,
+"end": 844.96,
+"en": "IT'S MIDNIGHT."
+},
+{
+"start": 844.96,
+"end": 845.88,
+"en": "IT'S 1:00."
+},
+{
+"start": 851.0,
+"end": 852.64,
+"en": "I HAVE SOMETHING YOU CAN DO."
+},
+{
+"start": 852.88,
+"end": 855.2,
+"en": "I have this new massage client, Steve."
+},
+{
+"start": 856.68,
+"end": 862.0,
+"en": "Anyway, um he's opening up a restaurant and he's looking for a head chef."
+},
+{
+"start": 864.16,
+"end": 865.96,
+"en": "Um hi there."
+},
+{
+"start": 866.72,
+"end": 867.92,
+"en": "Hi."
+},
+{
+"start": 867.92,
+"end": 868.24,
+"en": "Oh, yeah."
+},
+{
+"start": 868.24,
+"end": 868.84,
+"en": "No, I know."
+},
+{
+"start": 868.84,
+"end": 869.68,
+"en": "You're a chef."
+},
+{
+"start": 869.68,
+"end": 874.12,
+"en": "I know and I thought of you first, but um Chandler's the one who needs a job right now, so"
+},
+{
+"start": 876.84,
+"end": 878.96,
+"en": "Yeah, I just don't have a lot of cheffing experience."
+},
+{
+"start": 880.04,
+"end": 881.72,
+"en": "Unless it's an all-toast restaurant."
+},
+{
+"start": 882.96,
+"end": 883.32,
+"en": "Yeah."
+},
+{
+"start": 883.32,
+"end": 884.12,
+"en": "Yeah."
+},
+{
+"start": 884.12,
+"end": 886.24,
+"en": "What kind of food is he looking for?"
+},
+{
+"start": 886.24,
+"end": 888.04,
+"en": "Well, he wants to do something eclectic."
+},
+{
+"start": 888.04,
+"end": 891.48,
+"en": "So, he's looking for someone who can, you know, create the entire menu."
+},
+{
+"start": 891.48,
+"end": 892.68,
+"en": "Oh my god."
+},
+{
+"start": 892.68,
+"end": 893.6,
+"en": "Yeah, I know."
+},
+{
+"start": 893.6,
+"end": 894.76,
+"en": "So, what do you think?"
+},
+{
+"start": 896.84,
+"end": 897.48,
+"en": "Thanks Pheeb."
+},
+{
+"start": 897.48,
+"end": 900.24,
+"en": "I just don't really see myself in a big white hat."
+},
+{
+"start": 900.24,
+"end": 902.6,
+"en": "Okay."
+},
+{
+"start": 903.36,
+"end": 905.0,
+"en": "Oh Monica, guess what?"
+},
+{
+"start": 906.84,
+"end": 907.36,
+"en": "Oh Oh god."
+},
+{
+"start": 907.36,
+"end": 908.16,
+"en": "Okay."
+},
+{
+"start": 914.0,
+"end": 916.2,
+"en": "SURPRISE!"
+},
+{
+"start": 922.88,
+"end": 923.56,
+"en": "WHAT THE HELL ARE YOU DOING?"
+},
+{
+"start": 923.56,
+"end": 925.36,
+"en": "YOU SCARED THE CRAP OUT OF ME."
+},
+{
+"start": 927.56,
+"end": 928.24,
+"en": "WAS THAT THE CAKE?"
+},
+{
+"start": 928.24,
+"end": 928.92,
+"en": "YEAH."
+},
+{
+"start": 928.92,
+"end": 929.72,
+"en": "YEAH."
+},
+{
+"start": 929.88,
+"end": 931.32,
+"en": "I got a lemon schmush."
+},
+{
+"start": 932.6,
+"end": 934.28,
+"en": "Come on, she'll be here any minute."
+},
+{
+"start": 935.32,
+"end": 936.44,
+"en": "Hope it's okay."
+},
+{
+"start": 941.2,
+"end": 942.84,
+"en": "Happy birthday, Phoebe."
+},
+{
+"start": 944.96,
+"end": 947.4,
+"en": "Well, maybe we can make a a a B out of one of those roses."
+},
+{
+"start": 947.4,
+"end": 951.32,
+"en": "Yeah, we'll just use our special cake tools."
+},
+{
+"start": 951.32,
+"end": 952.96,
+"en": "Hey, WHAT'S GOING ON?"
+},
+{
+"start": 957.16,
+"end": 959.04,
+"en": "OH, IT'S SO GREAT."
+},
+{
+"start": 959.64,
+"end": 962.64,
+"en": "HOW COME YOU GUYS HAVE NEVER PLAYED poker with us?"
+},
+{
+"start": 962.64,
+"end": 963.56,
+"en": "Yeah, what is that?"
+},
+{
+"start": 963.56,
+"end": 964.8,
+"en": "Like some kind of guy thing?"
+},
+{
+"start": 964.8,
+"end": 967.0,
+"en": "Like some kind of sexist guy thing?"
+},
+{
+"start": 967.0,
+"end": 969.68,
+"en": "Like it's poker, so only guys can play."
+},
+{
+"start": 969.68,
+"end": 971.4,
+"en": "No, women are welcome to play."
+},
+{
+"start": 971.4,
+"end": 971.88,
+"en": "Oh, okay."
+},
+{
+"start": 971.88,
+"end": 972.64,
+"en": "So, then what is it?"
+},
+{
+"start": 972.64,
+"end": 977.6,
+"en": "Some kind of, you know, like like some kind of, you know, like All right, what is it?"
+},
+{
+"start": 979.72,
+"end": 982.16,
+"en": "We just don't happen to be any women in our game."
+},
+{
+"start": 982.16,
+"end": 985.68,
+"en": "Yeah, we just don't happen to know any women that know how to play poker."
+},
+{
+"start": 985.68,
+"end": 988.04,
+"en": "Oh, please, that is such a lame excuse."
+},
+{
+"start": 988.04,
+"end": 989.92,
+"en": "I mean, it's it's a typical guy response."
+},
+{
+"start": 989.92,
+"end": 992.44,
+"en": "Excuse me, do any of you know how to play?"
+},
+{
+"start": 992.44,
+"end": 995.36,
+"en": "No."
+},
+{
+"start": 995.36,
+"end": 996.88,
+"en": "But you could teach us."
+},
+{
+"start": 996.88,
+"end": 1000.91,
+"en": "No."
+},
+{
+"start": 1003.08,
+"end": 1006.68,
+"en": "Okay, so now we draw cards."
+},
+{
+"start": 1010.6,
+"end": 1012.08,
+"en": "So, I wouldn't need any, right?"
+},
+{
+"start": 1012.08,
+"end": 1013.16,
+"en": "Cuz I have a straight."
+},
+{
+"start": 1013.16,
+"end": 1014.24,
+"en": "OH, CONGRATULATIONS."
+},
+{
+"start": 1018.6,
+"end": 1020.6,
+"en": "OKAY, PHOEBE, HOW MANY DO YOU WANT?"
+},
+{
+"start": 1020.6,
+"end": 1022.56,
+"en": "OKAY, I just need two."
+},
+{
+"start": 1022.56,
+"end": 1025.0,
+"en": "The um 10 of spades and the six of clubs."
+},
+{
+"start": 1027.4,
+"end": 1030.56,
+"en": "No, um Phoebe, you can't do you can't Oh, wait, I have the 10 of spades."
+},
+{
+"start": 1030.56,
+"end": 1031.08,
+"en": "Here, do you WANT IT?"
+},
+{
+"start": 1031.08,
+"end": 1033.32,
+"en": "NO."
+},
+{
+"start": 1033.8,
+"end": 1036.52,
+"en": "UH NO, SEE UH YOU YOU CAN'T do that."
+},
+{
+"start": 1036.52,
+"end": 1036.96,
+"en": "You can't do that."
+},
+{
+"start": 1036.96,
+"end": 1037.24,
+"en": "okay."
+},
+{
+"start": 1037.24,
+"end": 1037.44,
+"en": "okay."
+},
+{
+"start": 1037.44,
+"end": 1038.04,
+"en": "I don't need him."
+},
+{
+"start": 1038.04,
+"end": 1039.04,
+"en": "I'm going for fours."
+},
+{
+"start": 1039.04,
+"end": 1039.88,
+"en": "OH, YOU'RE"
+},
+{
+"start": 1046.04,
+"end": 1047.24,
+"en": "ALL RIGHT, HERE WE GO."
+},
+{
+"start": 1047.24,
+"end": 1050.12,
+"en": "WE GOT SALMON rillettes and assorted crudités."
+},
+{
+"start": 1050.44,
+"end": 1052.72,
+"en": "Woah, woah, woah, Monica, what are you doing?"
+},
+{
+"start": 1052.72,
+"end": 1053.68,
+"en": "This is a poker game."
+},
+{
+"start": 1053.68,
+"end": 1056.32,
+"en": "You can't serve food with more than one syllable."
+},
+{
+"start": 1056.68,
+"end": 1062.92,
+"en": "It's got to be like chips or dip or prets."
+},
+{
+"start": 1062.92,
+"end": 1064.52,
+"en": "Okay, so at this point the dealer know what?"
+},
+{
+"start": 1064.52,
+"end": 1064.8,
+"en": "We got it."
+},
+{
+"start": 1064.8,
+"end": 1065.08,
+"en": "We got it."
+},
+{
+"start": 1065.08,
+"end": 1066.16,
+"en": "Let's play for real, all right?"
+},
+{
+"start": 1066.16,
+"end": 1068.12,
+"en": "High stakes, big bucks."
+},
+{
+"start": 1068.12,
+"end": 1069.0,
+"en": "All right, now you sure?"
+},
+{
+"start": 1069.0,
+"end": 1072.08,
+"en": "Phoebe just threw away two jacks because they didn't look happy."
+},
+{
+"start": 1076.36,
+"end": 1077.52,
+"en": "Yeah, I have a question."
+},
+{
+"start": 1079.88,
+"end": 1081.16,
+"en": "Well, uh, actually"
+},
+{
+"start": 1081.92,
+"end": 1084.84,
+"en": "not so much a question as more of a a general wondering."
+},
+{
+"start": 1086.36,
+"end": 1089.08,
+"en": "And Okay."
+},
+{
+"start": 1089.08,
+"end": 1090.88,
+"en": "Okay."
+},
+{
+"start": 1090.88,
+"end": 1091.84,
+"en": "Here it goes."
+},
+{
+"start": 1094.44,
+"end": 1100.56,
+"en": "Um Well, for a while now I've been wanting to um Yes."
+},
+{
+"start": 1100.56,
+"end": 1101.48,
+"en": "Yes."
+},
+{
+"start": 1101.48,
+"end": 1103.0,
+"en": "That's That's right."
+},
+{
+"start": 1104.92,
+"end": 1107.12,
+"en": "What?"
+},
+{
+"start": 1124.36,
+"end": 1125.56,
+"en": "All right, this is just Bactine."
+},
+{
+"start": 1125.56,
+"end": 1126.72,
+"en": "It won't hurt."
+},
+{
+"start": 1129.16,
+"end": 1129.76,
+"en": "Ow."
+},
+{
+"start": 1129.76,
+"end": 1130.44,
+"en": "Ow."
+},
+{
+"start": 1130.44,
+"end": 1132.0,
+"en": "Sorry, that was wax."
+},
+{
+"start": 1133.92,
+"end": 1135.92,
+"en": "Aw, poor little Tootie."
+},
+{
+"start": 1135.92,
+"end": 1137.24,
+"en": "He's scared to death."
+},
+{
+"start": 1137.24,
+"end": 1138.28,
+"en": "We should find his owner."
+},
+{
+"start": 1138.28,
+"end": 1141.04,
+"en": "Oh, we just put the poor little Tootie out in the hall."
+},
+{
+"start": 1141.96,
+"end": 1143.32,
+"en": "During the blackout?"
+},
+{
+"start": 1143.32,
+"end": 1144.36,
+"en": "He'll get trampled."
+},
+{
+"start": 1144.84,
+"end": 1148.28,
+"en": "Yeah."
+},
+{
+"start": 1150.24,
+"end": 1151.08,
+"en": "Hi, guys."
+},
+{
+"start": 1151.08,
+"end": 1151.56,
+"en": "Hey, baby."
+},
+{
+"start": 1151.56,
+"end": 1152.04,
+"en": "Hey."
+},
+{
+"start": 1152.04,
+"end": 1152.32,
+"en": "Hey."
+},
+{
+"start": 1152.32,
+"end": 1153.52,
+"en": "Oh, oh, how'd it go?"
+},
+{
+"start": 1153.52,
+"end": 1154.8,
+"en": "Um not so good."
+},
+{
+"start": 1154.8,
+"end": 1158.76,
+"en": "He walked me to the subway and said, \"We should do this again.\""
+},
+{
+"start": 1158.76,
+"end": 1159.56,
+"en": "What?"
+},
+{
+"start": 1159.56,
+"end": 1160.8,
+"en": "He said we should do it again."
+},
+{
+"start": 1160.8,
+"end": 1161.96,
+"en": "That's good, right?"
+},
+{
+"start": 1161.96,
+"end": 1162.84,
+"en": "Uh no."
+},
+{
+"start": 1162.84,
+"end": 1164.64,
+"en": "Loosely translated, \"We should do this again.\""
+},
+{
+"start": 1164.64,
+"end": 1167.08,
+"en": "means, \"You will never see me naked.\""
+},
+{
+"start": 1168.64,
+"end": 1169.96,
+"en": "Since when?"
+},
+{
+"start": 1170.08,
+"end": 1171.36,
+"en": "Since always."
+},
+{
+"start": 1171.36,
+"end": 1175.48,
+"en": "It's like dating language, you know, like \"It's not you.\""
+},
+{
+"start": 1175.48,
+"end": 1177.32,
+"en": "means, \"It is you.\""
+},
+{
+"start": 1177.64,
+"end": 1179.04,
+"en": "Or \"You're such a nice guy.\""
+},
+{
+"start": 1179.04,
+"end": 1185.0,
+"en": "means, \"I'm going to be dating leather-wearing alcoholics and complaining about them to you.\""
+},
+{
+"start": 1185.0,
+"end": 1187.72,
+"en": "Or or you know, um \"I think we should see other people.\""
+},
+{
+"start": 1187.72,
+"end": 1190.96,
+"en": "means, \"I already am.\""
+},
+{
+"start": 1190.96,
+"end": 1192.16,
+"en": "And everybody knows that."
+},
+{
+"start": 1192.16,
+"end": 1193.48,
+"en": "Oh yeah."
+},
+{
+"start": 1193.48,
+"end": 1194.68,
+"en": "Cushions the blow."
+},
+{
+"start": 1194.68,
+"end": 1199.56,
+"en": "Yeah, it's like when you're a kid and your parents put your dog to sleep and they tell you went off to live on some farm."
+},
+{
+"start": 1200.0,
+"end": 1200.6,
+"en": "That's funny."
+},
+{
+"start": 1200.6,
+"end": 1205.92,
+"en": "That No, because our parents actually did send our dog off to live on a farm."
+},
+{
+"start": 1206.12,
+"end": 1210.44,
+"en": "Uh Ross?"
+},
+{
+"start": 1210.44,
+"end": 1211.36,
+"en": "What hello?"
+},
+{
+"start": 1211.36,
+"end": 1213.16,
+"en": "The Millners' farm in Connecticut."
+},
+{
+"start": 1213.16,
+"end": 1219.92,
+"en": "The Millners', they had this unbelievable farm that they horses and then rabbits that he could chase and it would it"
+},
+{
+"start": 1223.12,
+"end": 1224.52,
+"en": "Oh my god, Chi-Chi."
+},
+{
+"start": 1225.08,
+"end": 1227.0,
+"en": "Hey hey, how was the first day?"
+},
+{
+"start": 1227.0,
+"end": 1228.76,
+"en": "Oh excellent."
+},
+{
+"start": 1228.76,
+"end": 1231.28,
+"en": "Everyone was so so nice."
+},
+{
+"start": 1231.32,
+"end": 1234.12,
+"en": "See, it pays to know the man who wears my shoes."
+},
+{
+"start": 1235.12,
+"end": 1237.68,
+"en": "Me."
+},
+{
+"start": 1237.96,
+"end": 1240.32,
+"en": "No, I didn't tell anybody that I knew you."
+},
+{
+"start": 1240.32,
+"end": 1240.88,
+"en": "Why not?"
+},
+{
+"start": 1240.88,
+"end": 1242.32,
+"en": "Oh, because you know,"
+},
+{
+"start": 1243.56,
+"end": 1244.84,
+"en": "they don't like you."
+},
+{
+"start": 1249.16,
+"end": 1249.96,
+"en": "What?"
+},
+{
+"start": 1249.96,
+"end": 1251.28,
+"en": "I thought you knew that."
+},
+{
+"start": 1251.28,
+"end": 1253.84,
+"en": "No."
+},
+{
+"start": 1253.96,
+"end": 1255.36,
+"en": "Who doesn't like me?"
+},
+{
+"start": 1255.36,
+"end": 1257.28,
+"en": "Everyone."
+},
+{
+"start": 1257.28,
+"end": 1260.2,
+"en": "Except for um No, everyone."
+},
+{
+"start": 1263.52,
+"end": 1265.04,
+"en": "What are you talking about?"
+},
+{
+"start": 1265.04,
+"end": 1266.68,
+"en": "Don't feel bad."
+},
+{
+"start": 1266.68,
+"end": 1268.72,
+"en": "You know, they used to like you a lot."
+},
+{
+"start": 1269.04,
+"end": 1276.16,
+"en": "But then you got promoted and you know, now you're all like Mr. Bossman, you know, Mr. Big, Mr. BIG, BOSSMAN BIG."
+},
+{
+"start": 1278.52,
+"end": 1279.96,
+"en": "I CAN'T BELIEVE IT."
+},
+{
+"start": 1279.96,
+"end": 1281.96,
+"en": "YEAH, YEAH, they even do you."
+},
+{
+"start": 1283.56,
+"end": 1284.92,
+"en": "They do me?"
+},
+{
+"start": 1285.68,
+"end": 1287.52,
+"en": "You know, like okay,"
+},
+{
+"start": 1288.24,
+"end": 1290.2,
+"en": "could that report be any later?"
+},
+{
+"start": 1296.16,
+"end": 1297.44,
+"en": "I don't sound like that."
+},
+{
+"start": 1297.44,
+"end": 1298.32,
+"en": "Oh, oh, Chandler."
+},
+{
+"start": 1298.32,
+"end": 1299.6,
+"en": "Yeah, you do."
+},
+{
+"start": 1300.8,
+"end": 1303.0,
+"en": "The hills are alive with the sound"
+},
+{
+"start": 1304.08,
+"end": 1305.28,
+"en": "OF MUSIC."
+},
+{
+"start": 1311.48,
+"end": 1312.72,
+"en": "MY SCONE!"
+},
+{
+"start": 1312.72,
+"end": 1313.8,
+"en": "MY SCONE!"
+},
+{
+"start": 1316.52,
+"end": 1317.76,
+"en": "OKAY, I DON'T SOUND LIKE THAT."
+},
+{
+"start": 1317.76,
+"end": 1319.32,
+"en": "That is so not true."
+},
+{
+"start": 1322.08,
+"end": 1326.44,
+"en": "That is so not That is so not That Oh, shut up."
+},
+{
+"start": 1328.12,
+"end": 1332.84,
+"en": "Guys, there's a somebody I'd like you to meet."
+},
+{
+"start": 1334.12,
+"end": 1336.08,
+"en": "Wait, wait, what is that?"
+},
+{
+"start": 1336.08,
+"end": 1337.36,
+"en": "That would be Marcel."
+},
+{
+"start": 1337.36,
+"end": 1338.04,
+"en": "Do you want to say hi?"
+},
+{
+"start": 1338.04,
+"end": 1339.56,
+"en": "No, no, I don't."
+},
+{
+"start": 1339.56,
+"end": 1340.84,
+"en": "Oh, he is precious."
+},
+{
+"start": 1340.84,
+"end": 1341.84,
+"en": "Where did you get him?"
+},
+{
+"start": 1341.84,
+"end": 1344.12,
+"en": "My friend Bethel rescued him from some lab."
+},
+{
+"start": 1344.12,
+"end": 1345.8,
+"en": "That is so cruel."
+},
+{
+"start": 1345.8,
+"end": 1346.36,
+"en": "Why?"
+},
+{
+"start": 1346.36,
+"end": 1348.56,
+"en": "Why would a parent name their child Bethel?"
+},
+{
+"start": 1352.04,
+"end": 1356.12,
+"en": "Hey, that monkey's got a Ross on his ass."
+},
+{
+"start": 1359.4,
+"end": 1362.52,
+"en": "Ross, is he going to live with you like in your apartment?"
+},
+{
+"start": 1362.52,
+"end": 1363.16,
+"en": "Yeah."
+},
+{
+"start": 1363.16,
+"end": 1365.92,
+"en": "I mean, it's been kind of quiet since Carol left, so."
+},
+{
+"start": 1365.92,
+"end": 1367.68,
+"en": "Why don't you just get a roommate?"
+},
+{
+"start": 1367.68,
+"end": 1368.6,
+"en": "Uh, I don't know."
+},
+{
+"start": 1368.6,
+"end": 1372.6,
+"en": "I think you reach a certain age, having a roommate is just kind of pathetic."
+},
+{
+"start": 1374.68,
+"end": 1379.76,
+"en": "Uh, sorry, that's that's pathet, which is Sanskrit for really cool way to live."
+},
+{
+"start": 1380.84,
+"end": 1384.12,
+"en": "Chandler's coming and he says he has like this incredible news."
+},
+{
+"start": 1384.12,
+"end": 1387.12,
+"en": "So, when he gets here, let's all act like, you know, Hey."
+},
+{
+"start": 1387.12,
+"end": 1387.52,
+"en": "Hey."
+},
+{
+"start": 1387.52,
+"end": 1388.24,
+"en": "Hey."
+},
+{
+"start": 1388.24,
+"end": 1390.4,
+"en": "Never mind, but it was going to be really good."
+},
+{
+"start": 1392.0,
+"end": 1393.08,
+"en": "What's going on?"
+},
+{
+"start": 1393.08,
+"end": 1393.64,
+"en": "What is up?"
+},
+{
+"start": 1393.64,
+"end": 1395.28,
+"en": "So, it's a typical day at work."
+},
+{
+"start": 1395.28,
+"end": 1401.48,
+"en": "I come in, putting my numbers, and Big Al calls me into his office and tells me he wants to make me processing supervisor."
+},
+{
+"start": 1401.72,
+"end": 1402.16,
+"en": "That is great."
+},
+{
+"start": 1402.16,
+"end": 1404.24,
+"en": "Congratulations."
+},
+{
+"start": 1404.24,
+"end": 1406.4,
+"en": "So, I quit."
+},
+{
+"start": 1406.8,
+"end": 1407.28,
+"en": "Why?"
+},
+{
+"start": 1407.28,
+"end": 1408.44,
+"en": "Why?"
+},
+{
+"start": 1408.44,
+"end": 1408.84,
+"en": "Why?"
+},
+{
+"start": 1408.84,
+"end": 1410.8,
+"en": "This was supposed to be a temp job."
+},
+{
+"start": 1411.04,
+"end": 1413.0,
+"en": "Chandler, you've been there for 5 years."
+},
+{
+"start": 1414.24,
+"end": 1418.08,
+"en": "If I took this promotion, it would be like admitting that this is what I actually do."
+},
+{
+"start": 1418.24,
+"end": 1419.88,
+"en": "So, was it a lot more money?"
+},
+{
+"start": 1419.92,
+"end": 1420.52,
+"en": "Doesn't matter."
+},
+{
+"start": 1420.52,
+"end": 1427.2,
+"en": "I just don't want to be one of those guys that's in his office until 12:00 at night worrying about the WENUS."
+},
+{
+"start": 1429.28,
+"end": 1430.68,
+"en": "The The WENUS?"
+},
+{
+"start": 1430.92,
+"end": 1432.92,
+"en": "Weekly Estimated Net Usage Systems."
+},
+{
+"start": 1432.92,
+"end": 1434.68,
+"en": "It's a processing term."
+},
+{
+"start": 1435.32,
+"end": 1437.12,
+"en": "Oh, that WENUS."
+},
+{
+"start": 1439.8,
+"end": 1441.16,
+"en": "Oh."
+},
+{
+"start": 1441.16,
+"end": 1442.84,
+"en": "Oh."
+},
+{
+"start": 1442.84,
+"end": 1443.44,
+"en": "What?"
+},
+{
+"start": 1443.44,
+"end": 1446.44,
+"en": "Ross."
+},
+{
+"start": 1454.28,
+"end": 1455.16,
+"en": "Ross."
+},
+{
+"start": 1455.16,
+"end": 1456.12,
+"en": "I'm here."
+},
+{
+"start": 1458.72,
+"end": 1459.64,
+"en": "You are?"
+},
+{
+"start": 1461.04,
+"end": 1463.04,
+"en": "What?"
+},
+{
+"start": 1463.04,
+"end": 1469.16,
+"en": "Um We were um we were just What?"
+},
+{
+"start": 1469.16,
+"end": 1469.52,
+"en": "What?"
+},
+{
+"start": 1469.52,
+"end": 1471.68,
+"en": "Um"
+},
+{
+"start": 1473.4,
+"end": 1473.64,
+"en": "Great."
+},
+{
+"start": 1473.64,
+"end": 1474.96,
+"en": "Now I'm having a baby."
+},
+{
+"start": 1476.2,
+"end": 1477.56,
+"en": "What?"
+},
+{
+"start": 1477.56,
+"end": 1478.12,
+"en": "What?"
+},
+{
+"start": 1478.12,
+"end": 1480.4,
+"en": "No, I'm I'm having I'M HAVING A BABY."
+},
+{
+"start": 1480.4,
+"end": 1482.29,
+"en": "I'M I'M HAVING A WHAT THE PHONE THE PHONE THE"
+},
+{
+"start": 1487.44,
+"end": 1488.6,
+"en": "ROSS."
+},
+{
+"start": 1488.6,
+"end": 1489.56,
+"en": "I'M HURT."
+},
+{
+"start": 1494.8,
+"end": 1495.41,
+"en": "MONICA, LET'S GO."
+},
+{
+"start": 1495.72,
+"end": 1496.4,
+"en": "COME ON, NOW."
+},
+{
+"start": 1496.4,
+"end": 1498.04,
+"en": "PEOPLE, woman in labor."
+},
+{
+"start": 1498.08,
+"end": 1499.28,
+"en": "Hey, Ross, look what I got going here."
+},
+{
+"start": 1499.28,
+"end": 1500.88,
+"en": "Yeah, save it for the cab, okay?"
+},
+{
+"start": 1502.28,
+"end": 1503.0,
+"en": "What are you doing?"
+},
+{
+"start": 1503.0,
+"end": 1503.56,
+"en": "What are you doing?"
+},
+{
+"start": 1503.56,
+"end": 1504.8,
+"en": "We're going to a hospital."
+},
+{
+"start": 1504.84,
+"end": 1505.96,
+"en": "What, so I can't look nice?"
+},
+{
+"start": 1505.96,
+"end": 1507.56,
+"en": "There might be doctors there."
+},
+{
+"start": 1508.0,
+"end": 1509.44,
+"en": "Joey, GET OUT OF THE FRIDGE."
+},
+{
+"start": 1509.44,
+"end": 1510.72,
+"en": "ALL RIGHT, ALL RIGHT."
+},
+{
+"start": 1512.12,
+"end": 1512.41,
+"en": "WHAT IS THAT?"
+},
+{
+"start": 1513.12,
+"end": 1513.96,
+"en": "For the ride."
+},
+{
+"start": 1513.96,
+"end": 1515.4,
+"en": "Oh, yeah, like in a cab."
+},
+{
+"start": 1515.4,
+"end": 1516.32,
+"en": "Save it."
+},
+{
+"start": 1516.32,
+"end": 1517.24,
+"en": "Okay, hating this."
+},
+{
+"start": 1517.24,
+"end": 1519.52,
+"en": "Monica, come on now, let's go."
+},
+{
+"start": 1519.64,
+"end": 1520.36,
+"en": "Baby coming."
+},
+{
+"start": 1520.36,
+"end": 1520.64,
+"en": "God."
+},
+{
+"start": 1520.64,
+"end": 1521.76,
+"en": "I can't believe it."
+},
+{
+"start": 1521.76,
+"end": 1523.12,
+"en": "I'm going to be an aunt."
+},
+{
+"start": 1523.12,
+"end": 1523.52,
+"en": "Oh, that's nice."
+},
+{
+"start": 1523.52,
+"end": 1525.04,
+"en": "I'm going to have like a nephew."
+},
+{
+"start": 1525.08,
+"end": 1526.2,
+"en": "Oh, that's nice."
+},
+{
+"start": 1526.2,
+"end": 1527.24,
+"en": "Get out."
+},
+{
+"start": 1527.6,
+"end": 1528.04,
+"en": "LET'S GO."
+},
+{
+"start": 1528.04,
+"end": 1528.84,
+"en": "COME"
+},
+{
+"start": 1530.48,
+"end": 1531.24,
+"en": "ALL RIGHT, ALL RIGHT, I'M GOING."
+},
+{
+"start": 1531.24,
+"end": 1533.36,
+"en": "I'M GOING."
+},
+{
+"start": 1539.4,
+"end": 1540.64,
+"en": "HERE WE GO."
+},
+{
+"start": 1541.08,
+"end": 1544.08,
+"en": "All right, okay Pheebs, guess who we saw today."
+},
+{
+"start": 1544.12,
+"end": 1545.08,
+"en": "Oh, oh, fun."
+},
+{
+"start": 1545.08,
+"end": 1545.68,
+"en": "Okay."
+},
+{
+"start": 1545.68,
+"end": 1546.96,
+"en": "Um, Liam Neeson."
+},
+{
+"start": 1546.96,
+"end": 1547.76,
+"en": "No."
+},
+{
+"start": 1547.76,
+"end": 1548.48,
+"en": "Roly Poly Seagal."
+},
+{
+"start": 1548.48,
+"end": 1549.52,
+"en": "No."
+},
+{
+"start": 1549.52,
+"end": 1550.92,
+"en": "The woman who cuts my hair."
+},
+{
+"start": 1550.92,
+"end": 1553.4,
+"en": "Okay, look, this is going to be a really long game."
+},
+{
+"start": 1553.76,
+"end": 1555.08,
+"en": "Your sister, Ursula."
+},
+{
+"start": 1555.36,
+"end": 1556.44,
+"en": "Oh, really?"
+},
+{
+"start": 1556.44,
+"end": 1560.04,
+"en": "Yeah, yeah, she works over at that place, uh Riff's, yeah, I know."
+},
+{
+"start": 1560.04,
+"end": 1560.76,
+"en": "Oh, you do?"
+},
+{
+"start": 1560.76,
+"end": 1563.12,
+"en": "Because she said you guys haven't talked in like years."
+},
+{
+"start": 1563.12,
+"end": 1564.24,
+"en": "Mhm, yeah."
+},
+{
+"start": 1566.96,
+"end": 1568.92,
+"en": "So, um, is she fat?"
+},
+{
+"start": 1571.4,
+"end": 1573.0,
+"en": "Not from where I was standing."
+},
+{
+"start": 1574.24,
+"end": 1575.32,
+"en": "Where were you standing?"
+},
+{
+"start": 1578.48,
+"end": 1581.92,
+"en": "Um, Pheebs, so you you guys just don't get along?"
+},
+{
+"start": 1582.16,
+"end": 1584.32,
+"en": "Mostly just dumb sister stuff, you know."
+},
+{
+"start": 1584.32,
+"end": 1588.2,
+"en": "I mean, like everyone always thought of her as the pretty one, you know, and"
+},
+{
+"start": 1589.04,
+"end": 1595.0,
+"en": "Oh, oh, she was the first one to start walking, even though I did it later that same day."
+},
+{
+"start": 1596.44,
+"end": 1599.84,
+"en": "But to my parents, by then it was like, yeah, right, well, what else is new?"
+},
+{
+"start": 1603.24,
+"end": 1606.04,
+"en": "Oh my gosh, Rachel Green."
+},
+{
+"start": 1606.24,
+"end": 1607.68,
+"en": "Like, are you okay?"
+},
+{
+"start": 1608.12,
+"end": 1609.4,
+"en": "W- Where's Paolo?"
+},
+{
+"start": 1609.84,
+"end": 1612.92,
+"en": "Rome jerk missed his flight."
+},
+{
+"start": 1613.2,
+"end": 1615.28,
+"en": "Oh, and then your face exploded?"
+},
+{
+"start": 1617.12,
+"end": 1619.04,
+"en": "No."
+},
+{
+"start": 1619.04,
+"end": 1620.16,
+"en": "Okay."
+},
+{
+"start": 1620.16,
+"end": 1629.92,
+"en": "I was at the airport getting into a cab when this woman this blonde planet with a pocketbook starts yelling at me."
+},
+{
+"start": 1629.92,
+"end": 1632.6,
+"en": "Something about HOW IT WAS HER CAB FIRST."
+},
+{
+"start": 1632.6,
+"end": 1636.92,
+"en": "And then the next thing I know she just starts starts pulling ME OUT BY MY HAIR."
+},
+{
+"start": 1636.92,
+"end": 1644.24,
+"en": "AND ALL OF THE SUDDEN I blow my attack whistle thingy and and then three MORE CABS SHOW UP."
+},
+{
+"start": 1644.24,
+"end": 1647.72,
+"en": "AS I'M GOING TO GET INTO A CAB, SHE TACKLES ME."
+},
+{
+"start": 1648.12,
+"end": 1652.64,
+"en": "AND I HIT MY HEAD ON THE CURB and I cut my lip ON MY WHISTLE."
+},
+{
+"start": 1655.52,
+"end": 1656.96,
+"en": "OH."
+},
+{
+"start": 1656.96,
+"end": 1658.84,
+"en": "EVERYBODY HAVING FUN AT THE PARTY?"
+},
+{
+"start": 1661.36,
+"end": 1662.92,
+"en": "ARE PEOPLE EATING MY DIP?"
+},
+{
+"start": 1663.36,
+"end": 1664.8,
+"en": "I DON'T KNOW WHY you're so embarrassed."
+},
+{
+"start": 1664.8,
+"end": 1666.52,
+"en": "They were very nice boobies."
+},
+{
+"start": 1668.24,
+"end": 1669.8,
+"en": "Nice?"
+},
+{
+"start": 1669.8,
+"end": 1671.0,
+"en": "They were nice."
+},
+{
+"start": 1671.16,
+"end": 1672.24,
+"en": "I mean, that that that's it?"
+},
+{
+"start": 1672.24,
+"end": 1673.96,
+"en": "I mean, mittens are nice."
+},
+{
+"start": 1675.68,
+"end": 1679.28,
+"en": "Okay, rock hard place, me."
+},
+{
+"start": 1685.24,
+"end": 1686.64,
+"en": "You're so funny."
+},
+{
+"start": 1687.68,
+"end": 1689.04,
+"en": "He's really funny."
+},
+{
+"start": 1690.24,
+"end": 1692.88,
+"en": "I wouldn't want to be there when when the laughter stops."
+},
+{
+"start": 1694.48,
+"end": 1696.24,
+"en": "Woah, woah, back up there, Sparky."
+},
+{
+"start": 1698.28,
+"end": 1699.68,
+"en": "What did you mean by that?"
+},
+{
+"start": 1699.72,
+"end": 1707.12,
+"en": "Um well, just seems as though that maybe you have intimacy issues, you know, that you use your humor as a way of keeping people at a distance."
+},
+{
+"start": 1708.76,
+"end": 1710.16,
+"en": "Huh."
+},
+{
+"start": 1710.16,
+"end": 1711.96,
+"en": "I mean, hey, I just met you."
+},
+{
+"start": 1711.96,
+"end": 1713.4,
+"en": "I don't know you from Adam."
+},
+{
+"start": 1714.76,
+"end": 1716.16,
+"en": "Only child, right?"
+},
+{
+"start": 1717.2,
+"end": 1719.4,
+"en": "Parents divorced before you hit puberty."
+},
+{
+"start": 1722.12,
+"end": 1722.56,
+"en": "Uh-huh."
+},
+{
+"start": 1722.56,
+"end": 1723.88,
+"en": "How did you know that?"
+},
+{
+"start": 1724.16,
+"end": 1725.16,
+"en": "It's textbook."
+},
+{
+"start": 1728.44,
+"end": 1729.0,
+"en": "Hey, you guys."
+},
+{
+"start": 1729.0,
+"end": 1729.6,
+"en": "Thank you."
+},
+{
+"start": 1729.6,
+"end": 1730.88,
+"en": "You all have a dad."
+},
+{
+"start": 1732.12,
+"end": 1733.2,
+"en": "Hey, how long are you in the city?"
+},
+{
+"start": 1733.2,
+"end": 1734.52,
+"en": "Just for a couple of days."
+},
+{
+"start": 1734.52,
+"end": 1735.8,
+"en": "I got a job midtown."
+},
+{
+"start": 1735.8,
+"end": 1739.96,
+"en": "I figure I'm better off staying with the kid than hauling my ass back and forth on a ferry."
+},
+{
+"start": 1740.72,
+"end": 1741.88,
+"en": "I don't know this one."
+},
+{
+"start": 1741.88,
+"end": 1743.44,
+"en": "Oh, this is my friend Roger."
+},
+{
+"start": 1743.44,
+"end": 1743.68,
+"en": "Hi."
+},
+{
+"start": 1743.68,
+"end": 1744.28,
+"en": "Hey."
+},
+{
+"start": 1744.28,
+"end": 1745.48,
+"en": "Hey, good to meet you, Roger."
+},
+{
+"start": 1745.48,
+"end": 1746.32,
+"en": "You too, sir."
+},
+{
+"start": 1746.32,
+"end": 1748.6,
+"en": "What happened to the uh puppet guy?"
+},
+{
+"start": 1749.2,
+"end": 1749.56,
+"en": "Dead."
+},
+{
+"start": 1749.56,
+"end": 1750.36,
+"en": "Dead."
+},
+{
+"start": 1750.6,
+"end": 1751.6,
+"en": "Oh, oh."
+},
+{
+"start": 1751.68,
+"end": 1752.92,
+"en": "Excuse me."
+},
+{
+"start": 1752.92,
+"end": 1754.8,
+"en": "So, Ross, how's the wife?"
+},
+{
+"start": 1757.44,
+"end": 1758.84,
+"en": "Oh, for two, huh?"
+},
+{
+"start": 1759.52,
+"end": 1761.88,
+"en": "Uh Chandler quick, say something funny."
+},
+{
+"start": 1764.52,
+"end": 1773.6,
+"en": "Ben, I want you to know that there may be sometimes when I'm I may not be around um like this."
+},
+{
+"start": 1776.84,
+"end": 1778.92,
+"en": "But I'll still always come back"
+},
+{
+"start": 1780.56,
+"end": 1781.52,
+"en": "like this."
+},
+{
+"start": 1783.44,
+"end": 1788.44,
+"en": "And sometimes I may be away longer like this."
+},
+{
+"start": 1792.56,
+"end": 1794.52,
+"en": "But I'll still always come back"
+},
+{
+"start": 1797.8,
+"end": 1798.84,
+"en": "like this."
+},
+{
+"start": 1800.8,
+"end": 1805.04,
+"en": "But sometimes I'll want you to steal third and I'll go like this."
+},
+{
+"start": 1814.4,
+"end": 1816.12,
+"en": "Oh, he's so amazing."
+},
+{
+"start": 1816.52,
+"end": 1817.8,
+"en": "Oh, I know."
+},
+{
+"start": 1817.8,
+"end": 1819.0,
+"en": "Look at him."
+},
+{
+"start": 1819.16,
+"end": 1821.16,
+"en": "Ben."
+},
+{
+"start": 1821.16,
+"end": 1822.92,
+"en": "Ben."
+},
+{
+"start": 1822.92,
+"end": 1823.88,
+"en": "Hey, Ben."
+},
+{
+"start": 1825.04,
+"end": 1826.12,
+"en": "Nothing."
+},
+{
+"start": 1826.12,
+"end": 1827.72,
+"en": "I don't think that's his name."
+},
+{
+"start": 1829.52,
+"end": 1831.76,
+"en": "Oh, look, look, he's closing his eyes."
+},
+{
+"start": 1832.84,
+"end": 1835.0,
+"en": "Oh, look, he's opening his eyes."
+},
+{
+"start": 1837.88,
+"end": 1839.8,
+"en": "He doesn't do much, does he?"
+},
+{
+"start": 1840.48,
+"end": 1842.76,
+"en": "No, this is pretty much it."
+},
+{
+"start": 1850.64,
+"end": 1851.76,
+"en": "You guys want to get some coffee?"
+},
+{
+"start": 1851.76,
+"end": 1851.92,
+"en": "Yeah."
+},
+{
+"start": 1851.92,
+"end": 1854.12,
+"en": "Yeah."
+},
+{
+"start": 1854.32,
+"end": 1855.96,
+"en": "Well, I'll see you guys later."
+},
+{
+"start": 1889.52,
+"end": 1891.64,
+"en": "Oh, look, he's closing his eyes again."
+},
+{
+"start": 1895.96,
+"end": 1896.84,
+"en": "How's it going?"
+},
+{
+"start": 1896.84,
+"end": 1898.04,
+"en": "All right, don't stare."
+},
+{
+"start": 1898.04,
+"end": 1900.4,
+"en": "He just finished throwing his clothes off the balcony."
+},
+{
+"start": 1900.68,
+"end": 1903.24,
+"en": "Now there's just a lot of gesturing and arm waving."
+},
+{
+"start": 1903.24,
+"end": 1906.4,
+"en": "Okay, that is either how could you or enormous breasts."
+},
+{
+"start": 1908.96,
+"end": 1909.92,
+"en": "Here he comes."
+},
+{
+"start": 1919.28,
+"end": 1924.4,
+"en": "Uh I am uh to say goodbye."
+},
+{
+"start": 1924.76,
+"end": 1926.0,
+"en": "Okay, bye-bye."
+},
+{
+"start": 1929.76,
+"end": 1931.6,
+"en": "Bye-bye."
+},
+{
+"start": 1931.6,
+"end": 1939.16,
+"en": "I really hate you for what you did to Rachel, but I still have five of these, so heat it at 375 until the cheese bubbles."
+},
+{
+"start": 1939.92,
+"end": 1942.48,
+"en": "Gracias."
+},
+{
+"start": 1943.12,
+"end": 1951.44,
+"en": "By the way, I just want to tell you, and I I think I'd speak for everyone when I say How could someone get a hold of your credit card number?"
+},
+{
+"start": 1951.44,
+"end": 1953.96,
+"en": "I have no idea, but look how much they spent."
+},
+{
+"start": 1953.96,
+"end": 1955.12,
+"en": "Monica, would you calm down?"
+},
+{
+"start": 1955.12,
+"end": 1958.08,
+"en": "The credit card people said you only have to pay for the stuff that you bought."
+},
+{
+"start": 1958.08,
+"end": 1960.64,
+"en": "Still, this is such reckless spending."
+},
+{
+"start": 1960.76,
+"end": 1965.68,
+"en": "I think when somebody steals your credit card, they've kind of already thrown caution to the wind."
+},
+{
+"start": 1969.24,
+"end": 1970.52,
+"en": "Wow, what a geek."
+},
+{
+"start": 1970.52,
+"end": 1973.72,
+"en": "They spent $69.95 on a Wonder Mop."
+},
+{
+"start": 1975.76,
+"end": 1976.8,
+"en": "That's me."
+},
+{
+"start": 1980.04,
+"end": 1981.8,
+"en": "Oh, oh, the yacht."
+},
+{
+"start": 1982.6,
+"end": 1984.24,
+"en": "Ross, he's doing it again."
+},
+{
+"start": 1984.24,
+"end": 1987.0,
+"en": "Marcel, stop humping the lamp."
+},
+{
+"start": 1987.0,
+"end": 1987.76,
+"en": "Stop humping."
+},
+{
+"start": 1987.76,
+"end": 1989.24,
+"en": "Now, Marcel, come come back."
+},
+{
+"start": 1989.24,
+"end": 1990.44,
+"en": "Come here, Marcel."
+},
+{
+"start": 1990.44,
+"end": 1991.72,
+"en": "No, no, no, not in my room."
+},
+{
+"start": 1991.72,
+"end": 1993.0,
+"en": "I'll get him."
+},
+{
+"start": 1993.0,
+"end": 1995.68,
+"en": "Ross, you've got to do something about the humping."
+},
+{
+"start": 1996.2,
+"end": 1996.48,
+"en": "What?"
+},
+{
+"start": 1996.48,
+"end": 1998.12,
+"en": "It's It's just a phase."
+},
+{
+"start": 1998.68,
+"end": 2000.6,
+"en": "Well, that's what we said about Joey."
+},
+{
+"start": 2003.8,
+"end": 2005.68,
+"en": "Hey, would you all relax?"
+},
+{
+"start": 2005.68,
+"end": 2006.88,
+"en": "It's not that big a deal."
+},
+{
+"start": 2006.88,
+"end": 2008.04,
+"en": "Marcel, stop it."
+},
+{
+"start": 2008.04,
+"end": 2009.88,
+"en": "Marcel, bad monkey."
+},
+{
+"start": 2009.88,
+"end": 2011.4,
+"en": "What?"
+},
+{
+"start": 2011.4,
+"end": 2014.84,
+"en": "Let's just say my Curious George doll is no longer curious."
+},
+{
+"start": 2021.44,
+"end": 2023.64,
+"en": "Ta-da!"
+},
+{
+"start": 2023.64,
+"end": 2025.04,
+"en": "Are we greeting each other this way now?"
+},
+{
+"start": 2025.04,
+"end": 2026.44,
+"en": "Because I like that."
+},
+{
+"start": 2028.32,
+"end": 2030.24,
+"en": "Look, I cleaned."
+},
+{
+"start": 2030.24,
+"end": 2032.64,
+"en": "I did the windows, I did the floors."
+},
+{
+"start": 2032.64,
+"end": 2036.76,
+"en": "I've even used all those attachments on the vacuum except for that little round one with the bristles."
+},
+{
+"start": 2036.76,
+"end": 2037.8,
+"en": "I don't know what that's for."
+},
+{
+"start": 2037.8,
+"end": 2040.4,
+"en": "Oh, yeah, nobody knows and we're not supposed to ask."
+},
+{
+"start": 2041.28,
+"end": 2042.44,
+"en": "So, what do you think?"
+},
+{
+"start": 2042.76,
+"end": 2043.32,
+"en": "Very clean."
+},
+{
+"start": 2043.32,
+"end": 2045.16,
+"en": "Great, really, it looks great."
+},
+{
+"start": 2048.64,
+"end": 2050.04,
+"en": "Oh."
+},
+{
+"start": 2050.04,
+"end": 2052.68,
+"en": "I I I see you moved the green ottoman."
+},
+{
+"start": 2056.4,
+"end": 2057.96,
+"en": "How did that happen?"
+},
+{
+"start": 2059.48,
+"end": 2059.88,
+"en": "I don't know."
+},
+{
+"start": 2059.88,
+"end": 2062.0,
+"en": "I I thought it looked better there."
+},
+{
+"start": 2062.2,
+"end": 2065.12,
+"en": "And I And also it's an extra cedar on the coffee table."
+},
+{
+"start": 2066.04,
+"end": 2067.56,
+"en": "Yeah, it's interesting."
+},
+{
+"start": 2069.48,
+"end": 2070.76,
+"en": "But you know what?"
+},
+{
+"start": 2070.76,
+"end": 2074.8,
+"en": "Just for fun, let's see what it looked like in the old spot."
+},
+{
+"start": 2076.0,
+"end": 2077.36,
+"en": "I just to compare."
+},
+{
+"start": 2078.52,
+"end": 2079.32,
+"en": "See."
+},
+{
+"start": 2079.32,
+"end": 2080.04,
+"en": "Ha!"
+},
+{
+"start": 2080.04,
+"end": 2082.4,
+"en": "Well, it looks good there, too."
+},
+{
+"start": 2082.4,
+"end": 2084.08,
+"en": "Let's just leave it there for a while."
+},
+{
+"start": 2085.52,
+"end": 2087.76,
+"en": "Can't believe you tried to move the green ottoman."
+},
+{
+"start": 2089.2,
+"end": 2091.16,
+"en": "Thank god you didn't try to fan out the magazines."
+},
+{
+"start": 2091.16,
+"end": 2093.24,
+"en": "I mean, she'll scratch your eyes right out."
+},
+{
+"start": 2093.84,
+"end": 2095.76,
+"en": "GUYS, I AM NOT THAT BAD."
+},
+{
+"start": 2096.04,
+"end": 2097.4,
+"en": "YEAH, you are, Monica."
+},
+{
+"start": 2098.64,
+"end": 2100.4,
+"en": "Remember if I lived with you?"
+},
+{
+"start": 2100.4,
+"end": 2102.04,
+"en": "You were like a little, YOU KNOW,"
+},
+{
+"start": 2106.16,
+"end": 2107.56,
+"en": "THAT IS SO UNFAIR."
+},
+{
+"start": 2107.76,
+"end": 2108.44,
+"en": "OH, COME ON."
+},
+{
+"start": 2108.44,
+"end": 2112.0,
+"en": "When we were kids, yours was the only Raggedy Ann doll that wasn't raggedy."
+},
+{
+"start": 2114.44,
+"end": 2116.36,
+"en": "Okay, so I'm responsible."
+},
+{
+"start": 2116.36,
+"end": 2117.28,
+"en": "I'm organized."
+},
+{
+"start": 2117.28,
+"end": 2119.44,
+"en": "But, hey, I can be a cook."
+},
+{
+"start": 2121.6,
+"end": 2123.88,
+"en": "All right, you madcap gal."
+},
+{
+"start": 2125.32,
+"end": 2126.72,
+"en": "Try to imagine this."
+},
+{
+"start": 2126.72,
+"end": 2130.8,
+"en": "The phone bill arrives, but you don't pay it right away."
+},
+{
+"start": 2130.8,
+"end": 2131.64,
+"en": "Why not?"
+},
+{
+"start": 2131.64,
+"end": 2133.2,
+"en": "Because you're A COOK."
+},
+{
+"start": 2135.24,
+"end": 2139.04,
+"en": "INSTEAD, YOU WAIT UNTIL THEY SEND you a notice."
+},
+{
+"start": 2139.04,
+"end": 2140.32,
+"en": "I could do that."
+},
+{
+"start": 2140.32,
+"end": 2140.88,
+"en": "Okay."
+},
+{
+"start": 2140.88,
+"end": 2141.36,
+"en": "Okay."
+},
+{
+"start": 2141.36,
+"end": 2150.28,
+"en": "Then, you let me go grocery shopping, and I buy laundry detergent, but it's not the one with the easy pour spout."
+},
+{
+"start": 2150.28,
+"end": 2152.08,
+"en": "Why would SOMEONE DO THAT?"
+},
+{
+"start": 2154.2,
+"end": 2155.6,
+"en": "ONE MIGHT WONDER."
+},
+{
+"start": 2156.56,
+"end": 2158.48,
+"en": "SOMEONE'S LEFT A glass on the coffee table."
+},
+{
+"start": 2158.48,
+"end": 2159.4,
+"en": "There's no coaster."
+},
+{
+"start": 2159.4,
+"end": 2160.44,
+"en": "It's a cold drink."
+},
+{
+"start": 2160.44,
+"end": 2161.76,
+"en": "It's a hot day."
+},
+{
+"start": 2161.96,
+"end": 2166.72,
+"en": "Little beads of condensation are inching their way closer and closer to the surface of the wood."
+},
+{
+"start": 2166.72,
+"end": 2167.72,
+"en": "STOP IT!"
+},
+{
+"start": 2171.32,
+"end": 2172.44,
+"en": "OH MY GOD."
+},
+{
+"start": 2173.04,
+"end": 2174.08,
+"en": "IT'S TRUE."
+},
+{
+"start": 2174.08,
+"end": 2175.4,
+"en": "WHO AM I?"
+},
+{
+"start": 2175.4,
+"end": 2177.64,
+"en": "MONICA, YOU'RE MOM."
+},
+{
+"start": 2185.92,
+"end": 2187.12,
+"en": "I'M GOING GO BED, GUYS."
+},
+{
+"start": 2187.12,
+"end": 2187.72,
+"en": "ALL RIGHT."
+},
+{
+"start": 2187.72,
+"end": 2188.64,
+"en": "GOOD NIGHT, MONICA."
+},
+{
+"start": 2188.64,
+"end": 2191.32,
+"en": "Um mine, you you're going to leave your shoes out here?"
+},
+{
+"start": 2193.0,
+"end": 2195.96,
+"en": "Uh-huh."
+},
+{
+"start": 2195.96,
+"end": 2196.44,
+"en": "Really?"
+},
+{
+"start": 2196.44,
+"end": 2201.92,
+"en": "Just just casually strewed about in that reckless, haphazard manner?"
+},
+{
+"start": 2203.68,
+"end": 2204.84,
+"en": "Doesn't matter?"
+},
+{
+"start": 2204.84,
+"end": 2205.56,
+"en": "I'll get them tomorrow."
+},
+{
+"start": 2205.56,
+"end": 2206.72,
+"en": "Or not."
+},
+{
+"start": 2209.08,
+"end": 2211.84,
+"en": "Whenever."
+},
+{
+"start": 2212.92,
+"end": 2215.12,
+"en": "She is a cook."
+},
+{
+"start": 2217.96,
+"end": 2219.96,
+"en": "Oh, I miss you already."
+},
+{
+"start": 2222.0,
+"end": 2223.8,
+"en": "Can you believe this happened?"
+},
+{
+"start": 2223.92,
+"end": 2224.56,
+"en": "No."
+},
+{
+"start": 2224.56,
+"end": 2225.36,
+"en": "No."
+},
+{
+"start": 2226.96,
+"end": 2228.28,
+"en": "And yet it did."
+},
+{
+"start": 2229.44,
+"end": 2230.32,
+"en": "Goodbye, Janice."
+},
+{
+"start": 2230.32,
+"end": 2231.4,
+"en": "Kiss me."
+},
+{
+"start": 2234.48,
+"end": 2236.0,
+"en": "Oh, Chandler, sorry."
+},
+{
+"start": 2236.8,
+"end": 2239.12,
+"en": "Oh, Chandler, sorry."
+},
+{
+"start": 2241.4,
+"end": 2242.64,
+"en": "Hey, Janice."
+},
+{
+"start": 2242.64,
+"end": 2243.68,
+"en": "I'm Monica."
+},
+{
+"start": 2244.0,
+"end": 2246.28,
+"en": "Okay, well, THIS WAS VERY SPECIAL."
+},
+{
+"start": 2248.12,
+"end": 2248.68,
+"en": "GREAT."
+},
+{
+"start": 2248.68,
+"end": 2251.48,
+"en": "YOU GOT TO GO AND SEE WHO'S OUT HERE."
+},
+{
+"start": 2251.48,
+"end": 2252.4,
+"en": "WHAT'S GOING ON?"
+},
+{
+"start": 2252.4,
+"end": 2253.88,
+"en": "OH, MY GOD."
+},
+{
+"start": 2254.64,
+"end": 2257.2,
+"en": "CHANDLER, STOP."
+},
+{
+"start": 2257.2,
+"end": 2259.28,
+"en": "Janice is going to go away now."
+},
+{
+"start": 2261.84,
+"end": 2263.16,
+"en": "I'LL BE RIGHT BACK."
+},
+{
+"start": 2263.16,
+"end": 2263.96,
+"en": "AHA."
+},
+{
+"start": 2265.0,
+"end": 2267.28,
+"en": "JOEY, look who it is."
+},
+{
+"start": 2267.72,
+"end": 2271.2,
+"en": "WHOA."
+},
+{
+"start": 2271.2,
+"end": 2271.76,
+"en": "OH, GOOD."
+},
+{
+"start": 2271.76,
+"end": 2273.0,
+"en": "JOEY'S HOME NOW."
+},
+{
+"start": 2273.0,
+"end": 2275.6,
+"en": "THIS is so much fun."
+},
+{
+"start": 2275.6,
+"end": 2278.2,
+"en": "This is like a reunion IN THE HALL."
+},
+{
+"start": 2280.8,
+"end": 2281.64,
+"en": "OH, HI, ROSS."
+},
+{
+"start": 2281.64,
+"end": 2284.08,
+"en": "YEAH, THERE'S SOMEONE I WANT you to SAY HI TO."
+},
+{
+"start": 2286.28,
+"end": 2287.72,
+"en": "YOU JUST HAPPENED TO CALL."
+},
+{
+"start": 2287.72,
+"end": 2288.88,
+"en": "HELLO, ROSS."
+},
+{
+"start": 2289.08,
+"end": 2289.76,
+"en": "YES, that's right."
+},
+{
+"start": 2289.76,
+"end": 2290.36,
+"en": "It's me."
+},
+{
+"start": 2290.36,
+"end": 2293.44,
+"en": "How did you know?"
+},
+{
+"start": 2293.44,
+"end": 2294.52,
+"en": "Keep the change."
+},
+{
+"start": 2295.8,
+"end": 2296.88,
+"en": "Thanks, Lizzie."
+},
+{
+"start": 2296.96,
+"end": 2298.36,
+"en": "Sure you don't want a pretzel?"
+},
+{
+"start": 2298.36,
+"end": 2300.0,
+"en": "No, I'm fine, thanks."
+},
+{
+"start": 2300.0,
+"end": 2301.12,
+"en": "See you."
+},
+{
+"start": 2307.12,
+"end": 2309.16,
+"en": "Huh."
+},
+{
+"start": 2309.16,
+"end": 2310.08,
+"en": "A thumb?"
+},
+{
+"start": 2312.72,
+"end": 2313.36,
+"en": "I know."
+},
+{
+"start": 2313.36,
+"end": 2313.68,
+"en": "I know."
+},
+{
+"start": 2313.68,
+"end": 2318.12,
+"en": "I opened it up and there it was just floating in there like this tiny little hitchhiker."
+},
+{
+"start": 2320.4,
+"end": 2323.4,
+"en": "Well, maybe it's a contest, you know, like collect all five."
+},
+{
+"start": 2324.04,
+"end": 2325.4,
+"en": "so pretty."
+},
+{
+"start": 2326.08,
+"end": 2327.72,
+"en": "This must have cost him a fortune."
+},
+{
+"start": 2327.72,
+"end": 2329.12,
+"en": "I can't believe he did this."
+},
+{
+"start": 2329.12,
+"end": 2329.52,
+"en": "Ross."
+},
+{
+"start": 2329.52,
+"end": 2336.24,
+"en": "Remember back in college when he fell in love with Carol and bought her that ridiculously expensive crystal duck?"
+},
+{
+"start": 2336.48,
+"end": 2337.76,
+"en": "What did you just say?"
+},
+{
+"start": 2350.12,
+"end": 2351.32,
+"en": "Crystal duck."
+},
+{
+"start": 2355.76,
+"end": 2356.8,
+"en": "No."
+},
+{
+"start": 2356.8,
+"end": 2357.64,
+"en": "No."
+},
+{
+"start": 2357.64,
+"end": 2358.32,
+"en": "No."
+},
+{
+"start": 2358.32,
+"end": 2361.04,
+"en": "The um the love part?"
+},
+{
+"start": 2362.84,
+"end": 2363.4,
+"en": "I forgot."
+},
+{
+"start": 2363.4,
+"end": 2364.2,
+"en": "Chandler."
+},
+{
+"start": 2367.92,
+"end": 2370.48,
+"en": "Oh my god."
+},
+{
+"start": 2371.36,
+"end": 2373.84,
+"en": "Oh, no, no, no, no."
+},
+{
+"start": 2374.6,
+"end": 2375.0,
+"en": "That's good."
+},
+{
+"start": 2375.0,
+"end": 2377.12,
+"en": "Just keep rubbing your head."
+},
+{
+"start": 2377.12,
+"end": 2378.6,
+"en": "That'll turn back time."
+},
+{
+"start": 2384.88,
+"end": 2385.96,
+"en": "This is unbelievable."
+},
+{
+"start": 2386.56,
+"end": 2388.48,
+"en": "I mean, this is unbelievable."
+},
+{
+"start": 2388.48,
+"end": 2388.76,
+"en": "I know."
+},
+{
+"start": 2388.76,
+"end": 2391.24,
+"en": "This is really really huge."
+},
+{
+"start": 2391.32,
+"end": 2392.36,
+"en": "No, it's not."
+},
+{
+"start": 2392.36,
+"end": 2392.96,
+"en": "It's small."
+},
+{
+"start": 2392.96,
+"end": 2393.56,
+"en": "It's tiny."
+},
+{
+"start": 2393.56,
+"end": 2394.16,
+"en": "It's petite."
+},
+{
+"start": 2394.16,
+"end": 2395.12,
+"en": "It's wee."
+},
+{
+"start": 2396.48,
+"end": 2401.04,
+"en": "Uh I don't think any of our lives are ever going to be the same ever again."
+},
+{
+"start": 2402.48,
+"end": 2405.36,
+"en": "Okay, is there a mute button on this woman?"
+},
+{
+"start": 2405.36,
+"end": 2407.12,
+"en": "I think this is so great."
+},
+{
+"start": 2407.12,
+"end": 2408.92,
+"en": "I mean, you and Ross."
+},
+{
+"start": 2408.92,
+"end": 2410.4,
+"en": "Did Did you have any idea?"
+},
+{
+"start": 2410.52,
+"end": 2411.32,
+"en": "No."
+},
+{
+"start": 2411.32,
+"end": 2412.12,
+"en": "None."
+},
+{
+"start": 2412.4,
+"end": 2416.92,
+"en": "I mean, my first night in the city he mentioned something about asking me out, but it nothing ever happened."
+},
+{
+"start": 2416.92,
+"end": 2419.84,
+"en": "So, I just W- W- What else did he say?"
+},
+{
+"start": 2419.84,
+"end": 2421.92,
+"en": "I mean, does he like want to go out with me?"
+},
+{
+"start": 2421.92,
+"end": 2426.84,
+"en": "Well, given that he's desperately in love with you, he probably wouldn't mind getting a cup of coffee or something."
+},
+{
+"start": 2428.28,
+"end": 2429.2,
+"en": "Oh my"
+},
+{
+"start": 2430.08,
+"end": 2431.44,
+"en": "All this time?"
+},
+{
+"start": 2432.16,
+"end": 2433.4,
+"en": "Well, I've got to talk to him."
+},
+{
+"start": 2433.4,
+"end": 2434.48,
+"en": "Yeah, he's in China."
+},
+{
+"start": 2434.48,
+"end": 2435.36,
+"en": "The country."
+},
+{
+"start": 2437.56,
+"end": 2438.6,
+"en": "No, no, wait."
+},
+{
+"start": 2438.6,
+"end": 2440.48,
+"en": "His flight doesn't leave for another 45 more minutes."
+},
+{
+"start": 2440.48,
+"end": 2441.44,
+"en": "the time difference?"
+},
+{
+"start": 2441.44,
+"end": 2442.48,
+"en": "From here to the airport?"
+},
+{
+"start": 2442.48,
+"end": 2444.96,
+"en": "Yes."
+},
+{
+"start": 2445.6,
+"end": 2446.84,
+"en": "YOU'RE NEVER GOING TO MAKE IT."
+},
+{
+"start": 2446.84,
+"end": 2447.72,
+"en": "TO TRY."
+},
+{
+"start": 2448.2,
+"end": 2450.48,
+"en": "RACHEL, what are you going to say to him?"
+},
+{
+"start": 2450.48,
+"end": 2452.08,
+"en": "I I I don't know."
+},
+{
+"start": 2452.08,
+"end": 2453.36,
+"en": "Well, then maybe you shouldn't go."
+},
+{
+"start": 2453.36,
+"end": 2456.68,
+"en": "He's right, cuz if you're just going to like break his heart, that's the kind of thing that can wait."
+},
+{
+"start": 2456.68,
+"end": 2459.36,
+"en": "Yeah, but if it's good news, you should tell him now."
+},
+{
+"start": 2459.44,
+"end": 2459.76,
+"en": "I don't know."
+},
+{
+"start": 2459.76,
+"end": 2461.36,
+"en": "Maybe I'll know when I see him."
+},
+{
+"start": 2461.36,
+"end": 2462.04,
+"en": "Here, look."
+},
+{
+"start": 2462.04,
+"end": 2465.08,
+"en": "All right, does this help?"
+},
+{
+"start": 2470.6,
+"end": 2475.4,
+"en": "Can you see my nipples through this shirt?"
+},
+{
+"start": 2475.4,
+"end": 2476.6,
+"en": "No."
+},
+{
+"start": 2476.6,
+"end": 2479.8,
+"en": "But don't worry, I'm sure they're still there."
+},
+{
+"start": 2479.8,
+"end": 2481.64,
+"en": "Where are you going, Mr. Suit Man?"
+},
+{
+"start": 2481.64,
+"end": 2488.24,
+"en": "Well, I have an appointment to see Dr. Robert Pillman, career counselor a go-go."
+},
+{
+"start": 2488.24,
+"end": 2489.56,
+"en": "I added the a go-go."
+},
+{
+"start": 2490.4,
+"end": 2491.48,
+"en": "Career counselor?"
+},
+{
+"start": 2491.72,
+"end": 2494.88,
+"en": "Hey, you guys all know what you want to do."
+},
+{
+"start": 2494.88,
+"end": 2495.84,
+"en": "I don't."
+},
+{
+"start": 2496.8,
+"end": 2499.8,
+"en": "Hey, you guys in the living room all know what you want to do."
+},
+{
+"start": 2500.6,
+"end": 2503.24,
+"en": "You know, you have goals, you have dreams."
+},
+{
+"start": 2503.24,
+"end": 2504.4,
+"en": "I don't have a dream."
+},
+{
+"start": 2504.56,
+"end": 2508.92,
+"en": "Uh the lesser known I don't have a dream speech."
+},
+{
+"start": 2509.68,
+"end": 2511.16,
+"en": "OH, I LOVE MY LIFE."
+},
+{
+"start": 2511.16,
+"end": 2512.56,
+"en": "I LOVE my life."
+},
+{
+"start": 2512.56,
+"end": 2513.96,
+"en": "A BRIAN SONG."
+},
+{
+"start": 2517.2,
+"end": 2519.0,
+"en": "THE MEETING WITH THAT GUY WENT GREAT?"
+},
+{
+"start": 2519.0,
+"end": 2520.12,
+"en": "So great."
+},
+{
+"start": 2520.12,
+"end": 2521.88,
+"en": "He showed me where the restaurant's going to be."
+},
+{
+"start": 2521.88,
+"end": 2524.04,
+"en": "It's a- It's this cute little place on 10th Street."
+},
+{
+"start": 2524.04,
+"end": 2527.04,
+"en": "It's not too big, it's not too small, it's just right."
+},
+{
+"start": 2527.04,
+"end": 2529.32,
+"en": "Was it formerly owned by a blonde woman and some bears?"
+},
+{
+"start": 2529.32,
+"end": 2530.52,
+"en": "Everybody, shh."
+},
+{
+"start": 2530.76,
+"end": 2536.92,
+"en": "Uh Central Perk is proud to present the music of Ms. PHOEBE BUFFAY."
+},
+{
+"start": 2540.2,
+"end": 2541.28,
+"en": "THANK YOU."
+},
+{
+"start": 2541.52,
+"end": 2542.36,
+"en": "HI."
+},
+{
+"start": 2542.36,
+"end": 2549.24,
+"en": "UM, I WANT TO START with a song that's about that moment when you suddenly realize what life is really all about."
+},
+{
+"start": 2549.68,
+"end": 2551.2,
+"en": "Okay, here we go."
+},
+{
+"start": 2555.28,
+"end": 2557.16,
+"en": "Okay, thank you very much."
+},
+{
+"start": 2557.6,
+"end": 2565.16,
+"en": "New York City has no power, and the milk is getting sour."
+},
+{
+"start": 2565.16,
+"end": 2572.04,
+"en": "But, to me, it is not scary, cuz I stay away from dairy."
+},
+{
+"start": 2579.76,
+"end": 2582.84,
+"en": "Hi."
+},
+{
+"start": 2582.84,
+"end": 2586.28,
+"en": "This guy says, \"Hello, I want to kill myself.\""
+},
+{
+"start": 2586.28,
+"end": 2587.52,
+"en": "Are you okay, sweetie?"
+},
+{
+"start": 2587.52,
+"end": 2593.92,
+"en": "I just feel like someone reached down my throat, grabbed my small intestine, pulled it out of my mouth, and tied it around my neck."
+},
+{
+"start": 2593.92,
+"end": 2597.16,
+"en": "Cookie?"
+},
+{
+"start": 2597.4,
+"end": 2598.88,
+"en": "Carol moved her stuff out today."
+},
+{
+"start": 2598.88,
+"end": 2599.96,
+"en": "Oh."
+},
+{
+"start": 2599.96,
+"end": 2600.88,
+"en": "Let me get you some coffee."
+},
+{
+"start": 2600.88,
+"end": 2603.4,
+"en": "Thanks."
+},
+{
+"start": 2605.04,
+"end": 2606.64,
+"en": "Ooh."
+},
+{
+"start": 2606.64,
+"end": 2607.32,
+"en": "No, oh, no."
+},
+{
+"start": 2607.32,
+"end": 2607.92,
+"en": "No, don't."
+},
+{
+"start": 2607.92,
+"end": 2611.32,
+"en": "Stop cleansing my aura."
+},
+{
+"start": 2611.32,
+"end": 2614.08,
+"en": "No, just leave my aura alone, okay?"
+},
+{
+"start": 2615.28,
+"end": 2616.6,
+"en": "I'll be fine, all right?"
+},
+{
+"start": 2616.6,
+"end": 2617.36,
+"en": "Really, everyone."
+},
+{
+"start": 2617.36,
+"end": 2618.72,
+"en": "I hope she'll be very happy."
+},
+{
+"start": 2618.72,
+"end": 2619.4,
+"en": "No, you don't."
+},
+{
+"start": 2619.4,
+"end": 2620.0,
+"en": "No, I don't."
+},
+{
+"start": 2620.0,
+"end": 2620.6,
+"en": "The hell with her."
+},
+{
+"start": 2620.6,
+"end": 2621.88,
+"en": "She left me."
+},
+{
+"start": 2623.16,
+"end": 2624.92,
+"en": "And you never knew she was a lesbian."
+},
+{
+"start": 2629.12,
+"end": 2630.76,
+"en": "No, okay?"
+},
+{
+"start": 2631.52,
+"end": 2634.56,
+"en": "Why does everyone keep fixating on that?"
+},
+{
+"start": 2635.84,
+"end": 2636.76,
+"en": "She didn't know."
+},
+{
+"start": 2636.76,
+"end": 2638.16,
+"en": "How should I know?"
+},
+{
+"start": 2640.52,
+"end": 2642.52,
+"en": "Sometimes I wish I was a lesbian."
+},
+{
+"start": 2644.8,
+"end": 2646.48,
+"en": "Did Did say that out loud?"
+},
+{
+"start": 2648.88,
+"end": 2649.72,
+"en": "All right, Ross."
+},
+{
+"start": 2649.72,
+"end": 2653.04,
+"en": "Look, you're feeling a lot of pain right now."
+},
+{
+"start": 2653.04,
+"end": 2654.32,
+"en": "You're angry."
+},
+{
+"start": 2654.32,
+"end": 2655.24,
+"en": "You're hurting."
+},
+{
+"start": 2655.72,
+"end": 2657.56,
+"en": "Can I tell you what the answer is?"
+},
+{
+"start": 2658.12,
+"end": 2659.32,
+"en": "Strip joints."
+},
+{
+"start": 2661.6,
+"end": 2662.8,
+"en": "COME ON, YOU'RE SINGLE."
+},
+{
+"start": 2662.8,
+"end": 2664.2,
+"en": "Have some hormones."
+},
+{
+"start": 2664.2,
+"end": 2666.24,
+"en": "I don't want to be single, okay?"
+},
+{
+"start": 2666.24,
+"end": 2668.88,
+"en": "I just I just I just want to be married again."
+},
+{
+"start": 2673.68,
+"end": 2677.88,
+"en": "And I just want to make a million dollars."
+}
+]
